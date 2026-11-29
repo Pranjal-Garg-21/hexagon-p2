@@ -43,7 +43,11 @@ class LLMClient:
         self.api_key = (api_key or os.environ.get("LLM_API_KEY") or os.environ.get("NVIDIA_API_KEY")
                         or os.environ.get("OPENROUTER_API_KEY"))
         self.model = model or os.environ.get("LLM_MODEL")
-        self.extra_body = json.loads(os.environ.get("LLM_EXTRA_BODY") or "{}")
+        try:
+            self.extra_body = json.loads(os.environ.get("LLM_EXTRA_BODY") or "{}")
+        except json.JSONDecodeError as e:
+            raise LLMError("LLM_EXTRA_BODY is not valid JSON (in a .env file wrap the value in single quotes, "
+                           f"e.g. LLM_EXTRA_BODY='{{\"chat_template_kwargs\":{{\"enable_thinking\":false}}}}'): {e}") from None
         if os.environ.get("LLM_SEED"):
             self.extra_body.setdefault("seed", int(os.environ["LLM_SEED"]))
         self.timeout, self.max_retries = timeout, max_retries
