@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """Grep the cleaned page text: python scripts/find.py REGEX [--doc ID ...] [-n 6] [--ctx 160]"""
 import argparse, json, re
-from pathlib import Path
 
-PAGES = Path(__file__).resolve().parent.parent / "data" / "pages.jsonl"
+import _bootstrap  # noqa: F401  (puts the repo root on sys.path)
+from rag.config import PAGES_PATH as PAGES
 
 ap = argparse.ArgumentParser()
 ap.add_argument("pattern")

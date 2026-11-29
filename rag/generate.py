@@ -104,6 +104,9 @@ def parse_response(raw, n_sources):
 
 
 def answer(question, retriever, llm, k=5, mode="hybrid", thinking_off=False, max_tokens=700, variant="hardened"):
+    if not re.search(r"\w", question or ""):          # blank or punctuation-only: nothing to search for
+        return {"abstained": True, "answer": "Please enter a question.", "cited": [], "citations": [], "invalid_citations": [],
+                "note": "empty_query", "question": question, "raw": "", "sources": []}
     hits = retriever.search(question, k=k, mode=mode)
     raw = llm.chat(build_messages(question, hits, thinking_off, variant), max_tokens=max_tokens)
     parsed = parse_response(raw, len(hits))

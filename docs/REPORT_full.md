@@ -216,7 +216,7 @@ python eval/build_eval.py && python scripts/verify_eval.py
 .venv/bin/python scripts/eval_generation.py --judge-model nvidia/nemotron-3-ultra-550b-a55b -k 5  --tag hybrid
 .venv/bin/python scripts/eval_generation.py --judge-model nvidia/nemotron-3-ultra-550b-a55b -k 10 --tag hybrid_k10
 .venv/bin/python scripts/run_injection_test.py --repeat 5 --temperature 0.7 --tag real3
-.venv/bin/python -m pytest -q tests                    # 33 unit tests
+.venv/bin/python -m pytest -q tests                    # 41 unit tests
 ```
 
 Result files: `eval/results/retrieval_*.json`, `generation_*.json`, `injection_*.json`, `faithfulness_audit_*.md`.

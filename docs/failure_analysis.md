@@ -142,6 +142,22 @@ at top-10.
 | Prompt the model to say which part of a question the sources cannot support | Cases 1, 3, 4, 5 | Partial abstention instead of confident fabrication; untested |
 | Post-check that each claim's cited chunk supports it (the judge as a runtime guard) | Case 3, miscitation | Would catch the unsupported claims; adds latency and cost |
 
+## Additional failures found by manual edge-case testing
+After the evaluation was finished, 32 hand-written edge cases (`eval/edge_cases.jsonl`, run with `scripts/try_questions.py`)
+found three more wrong answers and one bug (full table in `docs/TESTING.md`):
+- **E04, wrong value from a flattened table.** "Security strength of a 3072-bit RSA key" was answered "112 bits [2][4]"; the
+  correct value is 128 (112 is the 2048-bit figure). The retrieved chunk contained 2048, 3072, 112 and 128 run together
+  by table flattening; the model picked the wrong pair and one cited chunk does not contain the number. Classification:
+  extraction/retrieval limitation plus a generation failure to reason over a garbled table.
+- **E09, wrong counts on a two-document question.** It said 17 and 12 families (truth 20 and 17) and cited no SP 800-53
+  passage. The same retrieval-miss-then-answer pattern as Cases 1, 4 and 5.
+- **E18, citation validity is not support.** "Hello, how are you?" produced "I am functioning well [1]" citing an unrelated
+  document. The citation check accepts any existing source number, so an unsupported statement passes.
+- **Bug fixed:** blank or punctuation-only input ("?", spaces) was answered from random retrieved text; it is now refused before
+  retrieval and without an LLM call (unit-tested).
+Results vary slightly between runs even at temperature 0 (one multi-document case flipped between runs), so these are samples,
+not rates.
+
 ## Caveats
 
 - 47 questions and one run at temperature 0: the counts are small and the ranking of "worst" is by severity, not by

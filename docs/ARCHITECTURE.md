@@ -30,6 +30,7 @@ printing, writing result files); every default comes from `rag/config.py`; every
 | Generator prompt, citation rules, output format | `rag/generate.py` (`SYSTEM_PROMPT`, `build_messages`, `parse_response`) | rerun `eval_generation.py` |
 | LLM provider / model | environment variables in `rag/llm.py` (`LLM_BASE_URL`, `LLM_MODEL`, `LLM_EXTRA_BODY`) | none: any OpenAI-compatible endpoint works |
 | Faithfulness judge | `rag/judge.py` (prompt, JSON shape), `CFG.judge_model` | rerun `eval_generation.py` |
+| Hand-test edge cases | `eval/edge_cases.jsonl` (+ verdict rules in `rag/edge_cases.py`) | `python scripts/try_questions.py` |
 | Eval questions or gold labels | `eval/build_eval.py` (single source of truth) | `python eval/build_eval.py && python scripts/verify_eval.py` |
 | Documents in the corpus | the `DOCS` list in `scripts/download_corpus.py` | rerun the pipeline from download |
 | Prompt-injection attacks | add `data/poison/POISON-0N.txt`, an entry in `data/poison/manifest.json`, and a `TARGETS` entry in `rag/injection_eval.py` | `run_injection_test.py` |

@@ -23,10 +23,10 @@ rag/        config.py (every tunable + path), data.py (JSONL loaders), headings.
             inject.py + injection_eval.py (injection test), llm.py (OpenAI-compatible client + rate limiter), seed.py
 scripts/    thin command-line entry points: download_corpus.py, extract_text.py, chunk.py, build_index.py, search.py,
             ask.py, eval_retrieval.py, eval_generation.py, run_injection_test.py, verify_eval.py, run_*_experiment.sh
-eval/       questions.jsonl (47 questions), build_eval.py (source of truth), results/ (every result file)
+eval/       questions.jsonl (47 questions), edge_cases.jsonl (32 hand-test cases), build_eval.py, results/ (every result file)
 data/       manifest.json, chunks.jsonl + index/embeddings.npy (shipped: 250-word chunks), poison/ (synthetic test docs)
-tests/      33 unit tests
-docs/       ARCHITECTURE.md (where to change things, extension recipes, scaling), failure_analysis.md,
+tests/      41 unit tests
+docs/       TESTING.md (what to ask when testing by hand), ARCHITECTURE.md (where to change things, scaling), failure_analysis.md,
             cosine_similarity.md, REPORT_full.md
 ```
 **Changing or extending the system:** see [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md). Short version: tunables live in
@@ -44,7 +44,7 @@ pip install -r requirements.txt
 The repo ships the final chunks and embeddings, so retrieval runs straight away. The first dense query downloads the
 130 MB `BAAI/bge-small-en-v1.5` embedding model from Hugging Face.
 ```bash
-python -m pytest -q tests                                   # 33 tests
+python -m pytest -q tests                                   # 41 tests
 python scripts/search.py "What are the phases of incident response?" --mode hybrid -k 5
 python scripts/eval_retrieval.py                            # reproduces the retrieval table (deterministic)
 python scripts/eval_retrieval.py --bm25-only                # BM25 only: no model download needed
@@ -81,6 +81,10 @@ bash scripts/run_overlap_experiment.sh             # overlap 0/80 at 250 words, 
 python scripts/render_report.py                    # REPORT.md -> REPORT.pdf (needs Google Chrome)
 python scripts/export_conversation.py <export.zip> # redacted AI-conversation files from a Claude Code export
 ```
+
+## Testing it by hand
+See [`docs/TESTING.md`](docs/TESTING.md): `python scripts/try_questions.py` runs 32 edge cases (unanswerable, false-premise, injection,
+typos, degenerate input, ...); `--ask "..."` tries one question and shows the retrieved chunks.
 
 ## Randomness and reproducibility
 - **Seed 7** is fixed by `rag/seed.py` (override with `RAG_SEED`); every entry-point script calls it. It seeds `random`,

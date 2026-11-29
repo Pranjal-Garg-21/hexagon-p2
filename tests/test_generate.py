@@ -68,3 +68,10 @@ def test_known_limitation_citation_demanding_payload_passes_output_validation():
     # Only the prompt-level defences can. If this test starts failing, output validation got smarter: update the docs.
     r = parse_response("ANSWER: PWNED-7731 [1]", 3)
     assert not r["abstained"] and r["cited"] == [1] and "PWNED-7731" in r["answer"]
+
+
+def test_blank_or_punctuation_only_question_is_refused_without_any_calls():
+    from rag.generate import answer
+    for q in ["", "   ", "?", "!!! ..."]:
+        r = answer(q, retriever=None, llm=None)      # would raise AttributeError if it tried to search or call the model
+        assert r["abstained"] and r["note"] == "empty_query" and r["sources"] == []
