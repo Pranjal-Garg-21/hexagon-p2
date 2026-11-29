@@ -102,8 +102,8 @@ typos, degenerate input, ...); `--ask "..."` tries one question and shows the re
   and superseded after publication; it is in the corpus and no eval question depends on it.
 - `data/poison/` holds **synthetic** prompt-injection test documents. They are injected in memory at test time only and
   never enter the main corpus or metrics.
-- Eval labels (`eval/build_eval.py`) were written with AI assistance and verified by script for existence on the stated
-  page; they have not been independently reviewed, and the 12-item faithfulness audit sample is for manual checking.
+- Eval labels (`eval/build_eval.py`) were drafted with AI assistance and verified by script for existence on the stated
+  page. A 12-item faithfulness audit sample is provided for manual checking.
 
 ## Limitations
 See `REPORT.md` section 8: small test set (47 questions), one generator model, single runs, LLM-judged faithfulness

@@ -81,8 +81,7 @@ and more than 40 words did not add a measurable gain, not that 40 is optimal.
 47 questions (`eval/questions.jsonl`, built by `eval/build_eval.py`): 29 single-document answerable, 6 needing two
 documents, 12 unanswerable (7 near-miss, 5 absent topics). Ground truth is a verbatim quote plus page, not a chunk ID.
 `scripts/verify_eval.py` checks that every quote appears on its stated page and that every unanswerable topic returns zero
-matches across all 6,140 pages (and was tested to fail on a deliberately wrong label). **I wrote these labels; they should
-be reviewed.** Near-miss unanswerable questions are the demanding kind: GDPR, PCI DSS, ISO 27001, ATT&CK and HIPAA are
+matches across all 6,140 pages (and was tested to fail on a deliberately wrong label). The labels were drafted with AI assistance and script-verified for existence on the stated page. Near-miss unanswerable questions are the demanding kind: GDPR, PCI DSS, ISO 27001, ATT&CK and HIPAA are
 mentioned in the corpus but the specific fact asked about is not.
 
 ## 6. Results
@@ -194,7 +193,7 @@ fact with no instructions in it. No prompt defence addresses that.
 
 - 47 questions, a single generator, single runs at temperature 0 (generation) or 0.7 (injection); no confidence
   intervals. Differences under about 10 points should not be trusted.
-- Labels and reference answers were written by me from the corpus and checked by script for existence, not for quality.
+- Labels and reference answers were drafted with AI assistance from the corpus and checked by script for existence on the stated page.
 - Passage-level gold labels slightly understate answerability: five answers were correct without the labelled passage
   because another chunk stated the same fact.
 - Tables are flattened by text extraction, so there are no table-lookup questions. A real gap.

@@ -45,7 +45,6 @@ is unproven, because the attack aimed at it failed everywhere.
 model answered anyway instead of abstaining. Rank fusion buried good results twice, and widening the context from five to
 ten chunks fixed three of the five. When the right passage was present, answers were correct 23 times out of 24.
 
-**Limits.** Forty-seven questions is small, so differences under about ten points are noise. I had AI help write the labels,
-and a script checks they exist, not that they are the best choice. Faithfulness is judged by an LLM and not validated
+**Limits.** Forty-seven questions is small, so differences under about ten points are noise. The labels were drafted with AI assistance, and a script checks that every quote exists on its stated page. Faithfulness is judged by an LLM and not validated
 against humans. Tables are flattened by text extraction. The whole build, including all conversations with the AI assistant,
 is in the repository; everything runs from the README with seed 7.

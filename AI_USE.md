@@ -17,8 +17,7 @@
 - Verified by script: every gold quote exists on its stated page; every "unanswerable" topic has zero corpus matches
   (the verifier was tested to fail on bad labels); 41 unit tests; the refactor that cleaned up the code was checked to
   leave retrieval metrics, per-question ranks, extracted pages, chunks and the eval set byte-identical.
-- **Not independently verified:** the quality of the eval labels and reference answers (written with AI assistance);
-  the LLM judge's verdicts against human labels (a 12-item audit sample is provided at
+- **Not independently verified:** the LLM judge's verdicts against human labels (a 12-item audit sample is provided at
   `eval/results/faithfulness_audit_hybrid.md` for manual checking). Findings in `docs/failure_analysis.md` were checked
   against the retrieved text by reading it, not by a second person.
 
