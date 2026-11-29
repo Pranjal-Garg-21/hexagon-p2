@@ -53,7 +53,8 @@ python scripts/verify_eval.py                               # needs data/pages.j
 
 ## Steps that call an LLM (need an API key)
 Get a free key at https://build.nvidia.com (Nemotron models, OpenAI-compatible API). **Keep it in your shell
-environment only; never commit it.**
+environment only; never commit it.** Easiest: `cp .env.example .env`, edit `.env`, then `set -a; source .env; set +a`
+(`.env` is git-ignored). Or export the variables by hand:
 ```bash
 export NVIDIA_API_KEY=...                                  # your key
 export LLM_MODEL=nvidia/nemotron-3.5-lightning-30b-a3b
