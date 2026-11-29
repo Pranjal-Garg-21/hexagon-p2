@@ -1,0 +1,8 @@
+{
+  "model": "BAAI/bge-small-en-v1.5",
+  "chunks": "data/chunks_250.jsonl",
+  "n": 11623,
+  "dim": 384,
+  "max_seq_length": 512,
+  "seconds": 2342.9
+}

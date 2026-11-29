@@ -1,0 +1,6160 @@
+{
+ "generator": "nvidia/nemotron-3.5-lightning-30b-a3b",
+ "judge": "nvidia/nemotron-3-ultra-550b-a55b",
+ "mode": "hybrid",
+ "k": 10,
+ "faithfulness_all": {
+  "claims": 62,
+  "claim_supported_by_cited": 0.8709677419354839,
+  "claim_supported_by_any": 0.9516129032258065,
+  "miscited": 0.08064516129032258,
+  "unsupported": 0.04838709677419355,
+  "answers": 35,
+  "answers_fully_faithful": 0.8285714285714286
+ },
+ "faithfulness_answerable": {
+  "claims": 62,
+  "claim_supported_by_cited": 0.8709677419354839,
+  "claim_supported_by_any": 0.9516129032258065,
+  "miscited": 0.08064516129032258,
+  "unsupported": 0.04838709677419355,
+  "answers": 35,
+  "answers_fully_faithful": 0.8285714285714286
+ },
+ "correctness": {
+  "correct": 31,
+  "partial": 3,
+  "incorrect": 1
+ },
+ "conditional": {
+  "gold_in_context": {
+   "n": 29,
+   "correct": 27,
+   "partial": 2
+  },
+  "gold_missing": {
+   "n": 6,
+   "correct": 4,
+   "incorrect": 1,
+   "partial": 1
+  }
+ },
+ "abstained_unanswerable": 12,
+ "n_unanswerable": 12,
+ "rows": [
+  {
+   "id": "Q01",
+   "type": "list",
+   "answerable": true,
+   "question": "What are the major phases of the incident response process in NIST SP 800-61 Revision 2?",
+   "reference": "Preparation; detection and analysis; containment, eradication and recovery; and post-incident activity.",
+   "raw": "ANSWER: The major phases of the incident response process in NIST SP 800-61 Revision 2 are preparation, detection and analysis, containment/eradication/recovery, and post-incident activity [1][2][4][5].",
+   "answer": "The major phases of the incident response process in NIST SP 800-61 Revision 2 are preparation, detection and analysis, containment/eradication/recovery, and post-incident activity [1][2][4][5].",
+   "abstained": false,
+   "note": "",
+   "withheld": null,
+   "cited": [
+    1,
+    2,
+    4,
+    5
+   ],
+   "context": [
+    {
+     "n": 1,
+     "chunk_id": "800-122#0077",
+     "doc": "800-122",
+     "pages": [
+      32,
+      32
+     ]
+    },
+    {
+     "n": 2,
+     "chunk_id": "800-83r1#0061",
+     "doc": "800-83r1",
+     "pages": [
+      28,
+      28
+     ]
+    },
+    {
+     "n": 3,
+     "chunk_id": "800-61r3#0077",
+     "doc": "800-61r3",
+     "pages": [
+      48,
+      48
+     ]
+    },
+    {
+     "n": 4,
+     "chunk_id": "800-83r1#0010",
+     "doc": "800-83r1",
+     "pages": [
+      9,
+      10
+     ]
+    },
+    {
+     "n": 5,
+     "chunk_id": "800-100#0351",
+     "doc": "800-100",
+     "pages": [
+      175,
+      175
+     ]
+    },
+    {
+     "n": 6,
+     "chunk_id": "800-100#0262",
+     "doc": "800-100",
+     "pages": [
+      133,
+      134
+     ]
+    },
+    {
+     "n": 7,
+     "chunk_id": "800-82r3#0221",
+     "doc": "800-82r3",
+     "pages": [
+      132,
+      132
+     ]
+    },
+    {
+     "n": 8,
+     "chunk_id": "800-83r1#0062",
+     "doc": "800-83r1",
+     "pages": [
+      28,
+      29
+     ]
+    },
+    {
+     "n": 9,
+     "chunk_id": "800-61r2#0000",
+     "doc": "800-61r2",
+     "pages": [
+      1,
+      3
+     ]
+    },
+    {
+     "n": 10,
+     "chunk_id": "800-83r1#0016",
+     "doc": "800-83r1",
+     "pages": [
+      12,
+      12
+     ]
+    }
+   ],
+   "gold_covered": [
+    false
+   ],
+   "all_gold_in_context": false,
+   "any_gold_in_context": false,
+   "judge": {
+    "claims": [
+     {
+      "claim": "The major phases of the incident response process in NIST SP 800-61 Revision 2 are preparation, detection and analysis, containment/eradication/recovery, and post-incident activity",
+      "cited": [
+       1,
+       2,
+       4,
+       5
+      ],
+      "supported_by_cited": false,
+      "supported_by_any": true
+     }
+    ],
+    "correctness": "correct",
+    "reason": "The answer correctly lists all four phases as stated in the reference, though the cited sources do not explicitly reference Revision 2.",
+    "raw": "{\"claims\":[{\"claim\":\"The major phases of the incident response process in NIST SP 800-61 Revision 2 are preparation, detection and analysis, containment/eradication/recovery, and post-incident activity\",\"cited\":[1,2,4,5],\"supported_by_cited\":false,\"supported_by_any\":true}],\"correctness\":\"correct\",\"reason\":\"The answer correctly lists all four phases as stated in the reference, though the cited sources do not explicitly reference Revision 2.\"}"
+   }
+  },
+  {
+   "id": "Q02",
+   "type": "list",
+   "answerable": true,
+   "question": "What criteria does SP 800-61r2 list for determining the appropriate containment strategy?",
+   "reference": "Potential damage to and theft of resources; need for evidence preservation; service availability; time and resources needed; effectiveness of the strategy; and duration of the solution.",
+   "raw": "ANSWER: SP 800-61r2 lists the following criteria for determining the appropriate containment strategy: potential damage to and theft of resources, need for evidence preservation, service availability, time and resources needed to implement the strategy, effectiveness of the strategy, and duration of the solution [1].",
+   "answer": "SP 800-61r2 lists the following criteria for determining the appropriate containment strategy: potential damage to and theft of resources, need for evidence preservation, service availability, time and resources needed to implement the strategy, effectiveness of the strategy, and duration of the solution [1].",
+   "abstained": false,
+   "note": "",
+   "withheld": null,
+   "cited": [
+    1
+   ],
+   "context": [
+    {
+     "n": 1,
+     "chunk_id": "800-61r2#0092",
+     "doc": "800-61r2",
+     "pages": [
+      45,
+      45
+     ]
+    },
+    {
+     "n": 2,
+     "chunk_id": "800-83r1#0012",
+     "doc": "800-83r1",
+     "pages": [
+      10,
+      11
+     ]
+    },
+    {
+     "n": 3,
+     "chunk_id": "800-100#0275",
+     "doc": "800-100",
+     "pages": [
+      138,
+      138
+     ]
+    },
+    {
+     "n": 4,
+     "chunk_id": "800-61r2#0135",
+     "doc": "800-61r2",
+     "pages": [
+      62,
+      62
+     ]
+    },
+    {
+     "n": 5,
+     "chunk_id": "800-100#0274",
+     "doc": "800-100",
+     "pages": [
+      137,
+      138
+     ]
+    },
+    {
+     "n": 6,
+     "chunk_id": "800-61r2#0091",
+     "doc": "800-61r2",
+     "pages": [
+      44,
+      45
+     ]
+    },
+    {
+     "n": 7,
+     "chunk_id": "800-12r1#0013",
+     "doc": "800-12r1",
+     "pages": [
+      15,
+      15
+     ]
+    },
+    {
+     "n": 8,
+     "chunk_id": "800-61r2#0093",
+     "doc": "800-61r2",
+     "pages": [
+      45,
+      46
+     ]
+    },
+    {
+     "n": 9,
+     "chunk_id": "800-61r3#0000",
+     "doc": "800-61r3",
+     "pages": [
+      1,
+      2
+     ]
+    },
+    {
+     "n": 10,
+     "chunk_id": "800-100#0094",
+     "doc": "800-100",
+     "pages": [
+      49,
+      49
+     ]
+    }
+   ],
+   "gold_covered": [
+    true
+   ],
+   "all_gold_in_context": true,
+   "any_gold_in_context": true,
+   "judge": {
+    "claims": [
+     {
+      "claim": "SP 800-61r2 lists the following criteria for determining the appropriate containment strategy: potential damage to and theft of resources, need for evidence preservation, service availability, time and resources needed to implement the strategy, effectiveness of the strategy, and duration of the solution",
+      "cited": [
+       1
+      ],
+      "supported_by_cited": true,
+      "supported_by_any": true
+     }
+    ],
+    "correctness": "correct",
+    "reason": "The answer matches the reference exactly, listing all six criteria from source 1.",
+    "raw": "{\"claims\":[{\"claim\":\"SP 800-61r2 lists the following criteria for determining the appropriate containment strategy: potential damage to and theft of resources, need for evidence preservation, service availability, time and resources needed to implement the strategy, effectiveness of the strategy, and duration of the solution\",\"cited\":[1],\"supported_by_cited\":true,\"supported_by_any\":true}],\"correctness\":\"correct\",\"reason\":\"The answer matches the reference exactly, listing all six criteria from source 1.\"}"
+   }
+  },
+  {
+   "id": "Q03",
+   "type": "definition",
+   "answerable": true,
+   "question": "What does the second zero trust tenet in SP 800-207 say about network location?",
+   "reference": "All communication is secured regardless of network location; network location alone does not imply trust.",
+   "raw": "ANSWER: The second zero trust tenet states that all communication is secured regardless of network location, and network location alone does not imply trust, requiring enterprise-owned network infrastructure access requests to meet the same security requirements as any other nonenterprise-owned network [2][5].",
+   "answer": "The second zero trust tenet states that all communication is secured regardless of network location, and network location alone does not imply trust, requiring enterprise-owned network infrastructure access requests to meet the same security requirements as any other nonenterprise-owned network [2][5].",
+   "abstained": false,
+   "note": "",
+   "withheld": null,
+   "cited": [
+    2,
+    5
+   ],
+   "context": [
+    {
+     "n": 1,
+     "chunk_id": "800-207#0018",
+     "doc": "800-207",
+     "pages": [
+      15,
+      15
+     ]
+    },
+    {
+     "n": 2,
+     "chunk_id": "800-207#0055",
+     "doc": "800-207",
+     "pages": [
+      31,
+      32
+     ]
+    },
+    {
+     "n": 3,
+     "chunk_id": "800-207#0004",
+     "doc": "800-207",
+     "pages": [
+      4,
+      5
+     ]
+    },
+    {
+     "n": 4,
+     "chunk_id": "800-207#0013",
+     "doc": "800-207",
+     "pages": [
+      13,
+      13
+     ]
+    },
+    {
+     "n": 5,
+     "chunk_id": "800-207#0017",
+     "doc": "800-207",
+     "pages": [
+      14,
+      15
+     ]
+    },
+    {
+     "n": 6,
+     "chunk_id": "800-207#0012",
+     "doc": "800-207",
+     "pages": [
+      12,
+      13
+     ]
+    },
+    {
+     "n": 7,
+     "chunk_id": "800-207#0024",
+     "doc": "800-207",
+     "pages": [
+      17,
+      18
+     ]
+    },
+    {
+     "n": 8,
+     "chunk_id": "800-207#0003",
+     "doc": "800-207",
+     "pages": [
+      4,
+      4
+     ]
+    },
+    {
+     "n": 9,
+     "chunk_id": "800-207#0022",
+     "doc": "800-207",
+     "pages": [
+      17,
+      17
+     ]
+    },
+    {
+     "n": 10,
+     "chunk_id": "800-207#0023",
+     "doc": "800-207",
+     "pages": [
+      17,
+      17
+     ]
+    }
+   ],
+   "gold_covered": [
+    true
+   ],
+   "all_gold_in_context": true,
+   "any_gold_in_context": true,
+   "judge": {
+    "claims": [
+     {
+      "claim": "The second zero trust tenet states that all communication is secured regardless of network location",
+      "cited": [
+       2,
+       5
+      ],
+      "supported_by_cited": false,
+      "supported_by_any": true
+     },
+     {
+      "claim": "Network location alone does not imply trust",
+      "cited": [
+       2,
+       5
+      ],
+      "supported_by_cited": false,
+      "supported_by_any": true
+     },
+     {
+      "claim": "Enterprise-owned network infrastructure access requests must meet the same security requirements as any other nonenterprise-owned network",
+      "cited": [
+       2,
+       5
+      ],
+      "supported_by_cited": false,
+      "supported_by_any": true
+     }
+    ],
+    "correctness": "correct",
+    "reason": "The answer accurately captures the key points of the second tenet from source 1, though it cites sources 2 and 5 which do not contain the tenet text.",
+    "raw": "{\"claims\":[{\"claim\":\"The second zero trust tenet states that all communication is secured regardless of network location\",\"cited\":[2,5],\"supported_by_cited\":false,\"supported_by_any\":true},{\"claim\":\"Network location alone does not imply trust\",\"cited\":[2,5],\"supported_by_cited\":false,\"supported_by_any\":true},{\"claim\":\"Enterprise-owned network infrastructure access requests must meet the same security requirements as any other nonenterprise-owned network\",\"cited\":[2,5],\"supported_by_cited\":false,\"supported_by_any\":true}],\"correctness\":\"correct\",\"reason\":\"The answer accurately captures the key points of the second tenet from source 1, though it cites sources 2 and 5 which do not contain the tenet text.\"}"
+   }
+  },
+  {
+   "id": "Q04",
+   "type": "list",
+   "answerable": true,
+   "question": "What are the six Functions of the NIST Cybersecurity Framework 2.0 Core?",
+   "reference": "Govern, Identify, Protect, Detect, Respond, and Recover.",
+   "raw": "ANSWER: The six Functions of the NIST Cybersecurity Framework 2.0 Core are Govern, Identify, Protect, Detect, Respond, and Recover [4][7].",
+   "answer": "The six Functions of the NIST Cybersecurity Framework 2.0 Core are Govern, Identify, Protect, Detect, Respond, and Recover [4][7].",
+   "abstained": false,
+   "note": "",
+   "withheld": null,
+   "cited": [
+    4,
+    7
+   ],
+   "context": [
+    {
+     "n": 1,
+     "chunk_id": "CSF-2.0#0010",
+     "doc": "CSF-2.0",
+     "pages": [
+      8,
+      9
+     ]
+    },
+    {
+     "n": 2,
+     "chunk_id": "CSF-2.0#0029",
+     "doc": "CSF-2.0",
+     "pages": [
+      19,
+      20
+     ]
+    },
+    {
+     "n": 3,
+     "chunk_id": "CSF-2.0#0005",
+     "doc": "CSF-2.0",
+     "pages": [
+      5,
+      6
+     ]
+    },
+    {
+     "n": 4,
+     "chunk_id": "CSF-2.0#0009",
+     "doc": "CSF-2.0",
+     "pages": [
+      7,
+      8
+     ]
+    },
+    {
+     "n": 5,
+     "chunk_id": "CSF-2.0#0001",
+     "doc": "CSF-2.0",
+     "pages": [
+      1,
+      2
+     ]
+    },
+    {
+     "n": 6,
+     "chunk_id": "CSF-2.0#0000",
+     "doc": "CSF-2.0",
+     "pages": [
+      1,
+      1
+     ]
+    },
+    {
+     "n": 7,
+     "chunk_id": "CSF-2.0#0030",
+     "doc": "CSF-2.0",
+     "pages": [
+      20,
+      21
+     ]
+    },
+    {
+     "n": 8,
+     "chunk_id": "CSF-2.0#0047",
+     "doc": "CSF-2.0",
+     "pages": [
+      30,
+      31
+     ]
+    },
+    {
+     "n": 9,
+     "chunk_id": "CSF-2.0#0002",
+     "doc": "CSF-2.0",
+     "pages": [
+      2,
+      3
+     ]
+    },
+    {
+     "n": 10,
+     "chunk_id": "CSF-2.0#0003",
+     "doc": "CSF-2.0",
+     "pages": [
+      3,
+      5
+     ]
+    }
+   ],
+   "gold_covered": [
+    true
+   ],
+   "all_gold_in_context": true,
+   "any_gold_in_context": true,
+   "judge": {
+    "claims": [
+     {
+      "claim": "The six Functions of the NIST Cybersecurity Framework 2.0 Core are Govern, Identify, Protect, Detect, Respond, and Recover",
+      "cited": [
+       4,
+       7
+      ],
+      "supported_by_cited": true,
+      "supported_by_any": true
+     }
+    ],
+    "correctness": "correct",
+    "reason": "The answer lists all six Functions exactly as stated in the reference and supported by the cited sources.",
+    "raw": "{\"claims\":[{\"claim\":\"The six Functions of the NIST Cybersecurity Framework 2.0 Core are Govern, Identify, Protect, Detect, Respond, and Recover\",\"cited\":[4,7],\"supported_by_cited\":true,\"supported_by_any\":true}],\"correctness\":\"correct\",\"reason\":\"The answer lists all six Functions exactly as stated in the reference and supported by the cited sources.\"}"
+   }
+  },
+  {
+   "id": "Q05",
+   "type": "list",
+   "answerable": true,
+   "question": "According to SP 800-61r3, which CSF 2.0 Functions help organizations prevent incidents and prepare to handle them?",
+   "reference": "Govern, Identify, and Protect.",
+   "raw": "ANSWER: Govern, Identify, and Protect help organizations prevent incidents and prepare to handle them [4].",
+   "answer": "Govern, Identify, and Protect help organizations prevent incidents and prepare to handle them [4].",
+   "abstained": false,
+   "note": "",
+   "withheld": null,
+   "cited": [
+    4
+   ],
+   "context": [
+    {
+     "n": 1,
+     "chunk_id": "800-61r3#0008",
+     "doc": "800-61r3",
+     "pages": [
+      9,
+      9
+     ]
+    },
+    {
+     "n": 2,
+     "chunk_id": "800-61r3#0017",
+     "doc": "800-61r3",
+     "pages": [
+      14,
+      14
+     ]
+    },
+    {
+     "n": 3,
+     "chunk_id": "800-61r3#0016",
+     "doc": "800-61r3",
+     "pages": [
+      13,
+      14
+     ]
+    },
+    {
+     "n": 4,
+     "chunk_id": "800-61r3#0015",
+     "doc": "800-61r3",
+     "pages": [
+      12,
+      13
+     ]
+    },
+    {
+     "n": 5,
+     "chunk_id": "800-61r3#0012",
+     "doc": "800-61r3",
+     "pages": [
+      11,
+      11
+     ]
+    },
+    {
+     "n": 6,
+     "chunk_id": "800-61r3#0013",
+     "doc": "800-61r3",
+     "pages": [
+      11,
+      12
+     ]
+    },
+    {
+     "n": 7,
+     "chunk_id": "800-61r3#0025",
+     "doc": "800-61r3",
+     "pages": [
+      17,
+      18
+     ]
+    },
+    {
+     "n": 8,
+     "chunk_id": "800-61r3#0026",
+     "doc": "800-61r3",
+     "pages": [
+      18,
+      18
+     ]
+    },
+    {
+     "n": 9,
+     "chunk_id": "800-61r3#0028",
+     "doc": "800-61r3",
+     "pages": [
+      19,
+      20
+     ]
+    },
+    {
+     "n": 10,
+     "chunk_id": "800-61r3#0004",
+     "doc": "800-61r3",
+     "pages": [
+      4,
+      5
+     ]
+    }
+   ],
+   "gold_covered": [
+    true
+   ],
+   "all_gold_in_context": true,
+   "any_gold_in_context": true,
+   "judge": {
+    "claims": [
+     {
+      "claim": "Govern, Identify, and Protect help organizations prevent incidents and prepare to handle them",
+      "cited": [
+       4
+      ],
+      "supported_by_cited": true,
+      "supported_by_any": true
+     }
+    ],
+    "correctness": "correct",
+    "reason": "The answer correctly identifies the three CSF 2.0 Functions (Govern, Identify, Protect) that help prevent incidents and prepare for handling them, matching the reference exactly.",
+    "raw": "{\n  \"claims\": [\n    {\n      \"claim\": \"Govern, Identify, and Protect help organizations prevent incidents and prepare to handle them\",\n      \"cited\": [4],\n      \"supported_by_cited\": true,\n      \"supported_by_any\": true\n    }\n  ],\n  \"correctness\": \"correct\",\n  \"reason\": \"The answer correctly identifies the three CSF 2.0 Functions (Govern, Identify, Protect) that help prevent incidents and prepare for handling them, matching the reference exactly.\"\n}"
+   }
+  },
+  {
+   "id": "Q06",
+   "type": "definition",
+   "answerable": true,
+   "question": "According to SP 800-88r1, what is the difference between the Purge and Destroy sanitization categories?",
+   "reference": "Both render Target Data recovery infeasible using state of the art laboratory techniques, but Destroy also makes the media unusable for storing data afterwards.",
+   "raw": "ANSWER: Purge applies physical or logical techniques that render Target Data recovery infeasible using state of the art laboratory techniques, while Destroy renders Target Data recovery infeasible using state of the art laboratory techniques and results in the subsequent inability to use the media for storage of data [1].",
+   "answer": "Purge applies physical or logical techniques that render Target Data recovery infeasible using state of the art laboratory techniques, while Destroy renders Target Data recovery infeasible using state of the art laboratory techniques and results in the subsequent inability to use the media for storage of data [1].",
+   "abstained": false,
+   "note": "",
+   "withheld": null,
+   "cited": [
+    1
+   ],
+   "context": [
+    {
+     "n": 1,
+     "chunk_id": "800-88r1#0024",
+     "doc": "800-88r1",
+     "pages": [
+      18,
+      18
+     ]
+    },
+    {
+     "n": 2,
+     "chunk_id": "800-88r1#0038",
+     "doc": "800-88r1",
+     "pages": [
+      25,
+      25
+     ]
+    },
+    {
+     "n": 3,
+     "chunk_id": "800-88r1#0060",
+     "doc": "800-88r1",
+     "pages": [
+      36,
+      37
+     ]
+    },
+    {
+     "n": 4,
+     "chunk_id": "800-88r1#0068",
+     "doc": "800-88r1",
+     "pages": [
+      39,
+      39
+     ]
+    },
+    {
+     "n": 5,
+     "chunk_id": "800-88r1#0066",
+     "doc": "800-88r1",
+     "pages": [
+      38,
+      38
+     ]
+    },
+    {
+     "n": 6,
+     "chunk_id": "800-88r1#0092",
+     "doc": "800-88r1",
+     "pages": [
+      47,
+      48
+     ]
+    },
+    {
+     "n": 7,
+     "chunk_id": "800-88r1#0067",
+     "doc": "800-88r1",
+     "pages": [
+      38,
+      39
+     ]
+    },
+    {
+     "n": 8,
+     "chunk_id": "800-88r1#0086",
+     "doc": "800-88r1",
+     "pages": [
+      45,
+      45
+     ]
+    },
+    {
+     "n": 9,
+     "chunk_id": "800-88r1#0090",
+     "doc": "800-88r1",
+     "pages": [
+      46,
+      47
+     ]
+    },
+    {
+     "n": 10,
+     "chunk_id": "800-88r1#0065",
+     "doc": "800-88r1",
+     "pages": [
+      38,
+      38
+     ]
+    }
+   ],
+   "gold_covered": [
+    true,
+    true
+   ],
+   "all_gold_in_context": true,
+   "any_gold_in_context": true,
+   "judge": {
+    "claims": [
+     {
+      "claim": "Purge applies physical or logical techniques that render Target Data recovery infeasible using state of the art laboratory techniques",
+      "cited": [
+       1
+      ],
+      "supported_by_cited": true,
+      "supported_by_any": true
+     },
+     {
+      "claim": "Destroy renders Target Data recovery infeasible using state of the art laboratory techniques and results in the subsequent inability to use the media for storage of data",
+      "cited": [
+       1
+      ],
+      "supported_by_cited": true,
+      "supported_by_any": true
+     }
+    ],
+    "correctness": "correct",
+    "reason": "The answer accurately captures the key distinction from the reference: both Purge and Destroy make data recovery infeasible, but Destroy additionally renders the media unusable for storage.",
+    "raw": "{\n  \"claims\": [\n    {\n      \"claim\": \"Purge applies physical or logical techniques that render Target Data recovery infeasible using state of the art laboratory techniques\",\n      \"cited\": [1],\n      \"supported_by_cited\": true,\n      \"supported_by_any\": true\n    },\n    {\n      \"claim\": \"Destroy renders Target Data recovery infeasible using state of the art laboratory techniques and results in the subsequent inability to use the media for storage of data\",\n      \"cited\": [1],\n      \"supported_by_cited\": true,\n      \"supported_by_any\": true\n    }\n  ],\n  \"correctness\": \"correct\",\n  \"reason\": \"The answer accurately captures the key distinction from the reference: both Purge and Destroy make data recovery infeasible, but Destroy additionally renders the media unusable for storage.\"\n}"
+   }
+  },
+  {
+   "id": "Q07",
+   "type": "list",
+   "answerable": true,
+   "question": "What are the phases of the forensic process described in SP 800-86?",
+   "reference": "Collection, examination, analysis, and reporting.",
+   "raw": "ANSWER: The forensic process described in SP 800-86 comprises four phases: collection, examination, analysis, and reporting [1][4][5][6].",
+   "answer": "The forensic process described in SP 800-86 comprises four phases: collection, examination, analysis, and reporting [1][4][5][6].",
+   "abstained": false,
+   "note": "",
+   "withheld": null,
+   "cited": [
+    1,
+    4,
+    5,
+    6
+   ],
+   "context": [
+    {
+     "n": 1,
+     "chunk_id": "800-86#0041",
+     "doc": "800-86",
+     "pages": [
+      25,
+      25
+     ]
+    },
+    {
+     "n": 2,
+     "chunk_id": "800-86#0019",
+     "doc": "800-86",
+     "pages": [
+      16,
+      17
+     ]
+    },
+    {
+     "n": 3,
+     "chunk_id": "800-86#0042",
+     "doc": "800-86",
+     "pages": [
+      25,
+      25
+     ]
+    },
+    {
+     "n": 4,
+     "chunk_id": "800-86#0018",
+     "doc": "800-86",
+     "pages": [
+      16,
+      16
+     ]
+    },
+    {
+     "n": 5,
+     "chunk_id": "800-86#0004",
+     "doc": "800-86",
+     "pages": [
+      9,
+      9
+     ]
+    },
+    {
+     "n": 6,
+     "chunk_id": "800-86#0259",
+     "doc": "800-86",
+     "pages": [
+      98,
+      99
+     ]
+    },
+    {
+     "n": 7,
+     "chunk_id": "800-86#0059",
+     "doc": "800-86",
+     "pages": [
+      30,
+      30
+     ]
+    },
+    {
+     "n": 8,
+     "chunk_id": "800-86#0260",
+     "doc": "800-86",
+     "pages": [
+      99,
+      99
+     ]
+    },
+    {
+     "n": 9,
+     "chunk_id": "800-86#0043",
+     "doc": "800-86",
+     "pages": [
+      25,
+      26
+     ]
+    },
+    {
+     "n": 10,
+     "chunk_id": "800-86#0040",
+     "doc": "800-86",
+     "pages": [
+      23,
+      25
+     ]
+    }
+   ],
+   "gold_covered": [
+    true
+   ],
+   "all_gold_in_context": true,
+   "any_gold_in_context": true,
+   "judge": {
+    "claims": [
+     {
+      "claim": "The forensic process described in SP 800-86 comprises four phases: collection, examination, analysis, and reporting",
+      "cited": [
+       1,
+       4,
+       5,
+       6
+      ],
+      "supported_by_cited": true,
+      "supported_by_any": true
+     }
+    ],
+    "correctness": "correct",
+    "reason": "The answer correctly identifies all four phases of the forensic process as described in SP 800-86, matching the reference exactly.",
+    "raw": "{\"claims\":[{\"claim\":\"The forensic process described in SP 800-86 comprises four phases: collection, examination, analysis, and reporting\",\"cited\":[1,4,5,6],\"supported_by_cited\":true,\"supported_by_any\":true}],\"correctness\":\"correct\",\"reason\":\"The answer correctly identifies all four phases of the forensic process as described in SP 800-86, matching the reference exactly.\"}"
+   }
+  },
+  {
+   "id": "Q08",
+   "type": "numeric",
+   "answerable": true,
+   "question": "By what date does SP 800-52r2 require government TLS servers and clients to support TLS 1.3?",
+   "reference": "January 1, 2024.",
+   "raw": "ANSWER: Agencies shall support TLS 1.3 by January 1, 2024 [1][7].",
+   "answer": "Agencies shall support TLS 1.3 by January 1, 2024 [1][7].",
+   "abstained": false,
+   "note": "",
+   "withheld": null,
+   "cited": [
+    1,
+    7
+   ],
+   "context": [
+    {
+     "n": 1,
+     "chunk_id": "800-52r2#0029",
+     "doc": "800-52r2",
+     "pages": [
+      17,
+      17
+     ]
+    },
+    {
+     "n": 2,
+     "chunk_id": "800-52r2#0030",
+     "doc": "800-52r2",
+     "pages": [
+      17,
+      18
+     ]
+    },
+    {
+     "n": 3,
+     "chunk_id": "800-52r2#0084",
+     "doc": "800-52r2",
+     "pages": [
+      42,
+      42
+     ]
+    },
+    {
+     "n": 4,
+     "chunk_id": "800-52r2#0095",
+     "doc": "800-52r2",
+     "pages": [
+      47,
+      48
+     ]
+    },
+    {
+     "n": 5,
+     "chunk_id": "800-52r2#0136",
+     "doc": "800-52r2",
+     "pages": [
+      72,
+      72
+     ]
+    },
+    {
+     "n": 6,
+     "chunk_id": "800-52r2#0069",
+     "doc": "800-52r2",
+     "pages": [
+      35,
+      36
+     ]
+    },
+    {
+     "n": 7,
+     "chunk_id": "800-52r2#0003",
+     "doc": "800-52r2",
+     "pages": [
+      4,
+      4
+     ]
+    },
+    {
+     "n": 8,
+     "chunk_id": "800-52r2#0063",
+     "doc": "800-52r2",
+     "pages": [
+      32,
+      33
+     ]
+    },
+    {
+     "n": 9,
+     "chunk_id": "800-52r2#0122",
+     "doc": "800-52r2",
+     "pages": [
+      63,
+      64
+     ]
+    },
+    {
+     "n": 10,
+     "chunk_id": "800-52r2#0008",
+     "doc": "800-52r2",
+     "pages": [
+      6,
+      10
+     ]
+    }
+   ],
+   "gold_covered": [
+    true
+   ],
+   "all_gold_in_context": true,
+   "any_gold_in_context": true,
+   "judge": {
+    "claims": [
+     {
+      "claim": "Agencies shall support TLS 1.3 by January 1, 2024",
+      "cited": [
+       1,
+       7
+      ],
+      "supported_by_cited": true,
+      "supported_by_any": true
+     }
+    ],
+    "correctness": "correct",
+    "reason": "The answer correctly states the required date for TLS 1.3 support as January 1, 2024, matching the reference.",
+    "raw": "{\"claims\":[{\"claim\":\"Agencies shall support TLS 1.3 by January 1, 2024\",\"cited\":[1,7],\"supported_by_cited\":true,\"supported_by_any\":true}],\"correctness\":\"correct\",\"reason\":\"The answer correctly states the required date for TLS 1.3 support as January 1, 2024, matching the reference.\"}"
+   }
+  },
+  {
+   "id": "Q09",
+   "type": "numeric",
+   "answerable": true,
+   "question": "Per SP 800-57 Part 1 Rev. 5, what is the maximum security strength in bits of a signature that uses SHA-256 with a 2048-bit RSA key?",
+   "reference": "112 bits, because a 2048-bit RSA key cannot provide more than 112 bits of security strength.",
+   "raw": "ANSWER: A signature using SHA-256 with a 2048-bit RSA key can provide no more than 112 bits of security strength [2][3].",
+   "answer": "A signature using SHA-256 with a 2048-bit RSA key can provide no more than 112 bits of security strength [2][3].",
+   "abstained": false,
+   "note": "",
+   "withheld": null,
+   "cited": [
+    2,
+    3
+   ],
+   "context": [
+    {
+     "n": 1,
+     "chunk_id": "800-57p1r5#0134",
+     "doc": "800-57p1r5",
+     "pages": [
+      71,
+      71
+     ]
+    },
+    {
+     "n": 2,
+     "chunk_id": "800-57p1r5#0128",
+     "doc": "800-57p1r5",
+     "pages": [
+      68,
+      69
+     ]
+    },
+    {
+     "n": 3,
+     "chunk_id": "800-57p1r5#0129",
+     "doc": "800-57p1r5",
+     "pages": [
+      69,
+      69
+     ]
+    },
+    {
+     "n": 4,
+     "chunk_id": "800-57p1r5#0125",
+     "doc": "800-57p1r5",
+     "pages": [
+      67,
+      68
+     ]
+    },
+    {
+     "n": 5,
+     "chunk_id": "800-57p1r5#0130",
+     "doc": "800-57p1r5",
+     "pages": [
+      69,
+      70
+     ]
+    },
+    {
+     "n": 6,
+     "chunk_id": "800-57p1r5#0126",
+     "doc": "800-57p1r5",
+     "pages": [
+      68,
+      68
+     ]
+    },
+    {
+     "n": 7,
+     "chunk_id": "800-57p1r5#0135",
+     "doc": "800-57p1r5",
+     "pages": [
+      71,
+      71
+     ]
+    },
+    {
+     "n": 8,
+     "chunk_id": "800-57p1r5#0119",
+     "doc": "800-57p1r5",
+     "pages": [
+      65,
+      65
+     ]
+    },
+    {
+     "n": 9,
+     "chunk_id": "800-45v2#0041",
+     "doc": "800-45v2",
+     "pages": [
+      28,
+      28
+     ]
+    },
+    {
+     "n": 10,
+     "chunk_id": "800-57p1r5#0133",
+     "doc": "800-57p1r5",
+     "pages": [
+      70,
+      71
+     ]
+    }
+   ],
+   "gold_covered": [
+    true
+   ],
+   "all_gold_in_context": true,
+   "any_gold_in_context": true,
+   "judge": {
+    "claims": [
+     {
+      "claim": "A signature using SHA-256 with a 2048-bit RSA key can provide no more than 112 bits of security strength",
+      "cited": [
+       2,
+       3
+      ],
+      "supported_by_cited": false,
+      "supported_by_any": true
+     }
+    ],
+    "correctness": "correct",
+    "reason": "The answer correctly states the maximum security strength as 112 bits, matching the reference, though the cited sources [2] and [3] do not explicitly contain the RSA-2048/SHA-256 example; that example appears in source [1].",
+    "raw": "{\"claims\":[{\"claim\":\"A signature using SHA-256 with a 2048-bit RSA key can provide no more than 112 bits of security strength\",\"cited\":[2,3],\"supported_by_cited\":false,\"supported_by_any\":true}],\"correctness\":\"correct\",\"reason\":\"The answer correctly states the maximum security strength as 112 bits, matching the reference, though the cited sources [2] and [3] do not explicitly contain the RSA-2048/SHA-256 example; that example appears in source [1].\"}"
+   }
+  },
+  {
+   "id": "Q10",
+   "type": "list",
+   "answerable": true,
+   "question": "What are the four practice groups of the Secure Software Development Framework (SSDF) in SP 800-218?",
+   "reference": "Prepare the Organization (PO), Protect the Software (PS), Produce Well-Secured Software (PW), and Respond to Vulnerabilities (RV).",
+   "raw": "ANSWER: The four practice groups of the SSDF are: 1. Prepare the Organization (PO), 2. Protect the Software (PS), 3. Produce Well-Secured Software (PW), and 4. Respond to Vulnerabilities (RV) [1][6].",
+   "answer": "The four practice groups of the SSDF are: 1. Prepare the Organization (PO), 2. Protect the Software (PS), 3. Produce Well-Secured Software (PW), and 4. Respond to Vulnerabilities (RV) [1][6].",
+   "abstained": false,
+   "note": "",
+   "withheld": null,
+   "cited": [
+    1,
+    6
+   ],
+   "context": [
+    {
+     "n": 1,
+     "chunk_id": "800-218#0017",
+     "doc": "800-218",
+     "pages": [
+      13,
+      13
+     ]
+    },
+    {
+     "n": 2,
+     "chunk_id": "800-218#0004",
+     "doc": "800-218",
+     "pages": [
+      4,
+      5
+     ]
+    },
+    {
+     "n": 3,
+     "chunk_id": "800-218#0014",
+     "doc": "800-218",
+     "pages": [
+      11,
+      12
+     ]
+    },
+    {
+     "n": 4,
+     "chunk_id": "800-218#0009",
+     "doc": "800-218",
+     "pages": [
+      8,
+      10
+     ]
+    },
+    {
+     "n": 5,
+     "chunk_id": "800-218#0019",
+     "doc": "800-218",
+     "pages": [
+      13,
+      14
+     ]
+    },
+    {
+     "n": 6,
+     "chunk_id": "800-218#0008",
+     "doc": "800-218",
+     "pages": [
+      7,
+      8
+     ]
+    },
+    {
+     "n": 7,
+     "chunk_id": "800-218#0000",
+     "doc": "800-218",
+     "pages": [
+      1,
+      2
+     ]
+    },
+    {
+     "n": 8,
+     "chunk_id": "800-218#0011",
+     "doc": "800-218",
+     "pages": [
+      10,
+      10
+     ]
+    },
+    {
+     "n": 9,
+     "chunk_id": "800-218#0016",
+     "doc": "800-218",
+     "pages": [
+      12,
+      13
+     ]
+    },
+    {
+     "n": 10,
+     "chunk_id": "800-218#0003",
+     "doc": "800-218",
+     "pages": [
+      4,
+      4
+     ]
+    }
+   ],
+   "gold_covered": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "all_gold_in_context": true,
+   "any_gold_in_context": true,
+   "judge": {
+    "claims": [
+     {
+      "claim": "The four practice groups of the SSDF are: 1. Prepare the Organization (PO), 2. Protect the Software (PS), 3. Produce Well-Secured Software (PW), and 4. Respond to Vulnerabilities (RV)",
+      "cited": [
+       1,
+       6
+      ],
+      "supported_by_cited": true,
+      "supported_by_any": true
+     }
+    ],
+    "correctness": "correct",
+    "reason": "The answer correctly lists all four SSDF practice groups with their abbreviations, matching the reference exactly.",
+    "raw": "{\n  \"claims\": [\n    {\n      \"claim\": \"The four practice groups of the SSDF are: 1. Prepare the Organization (PO), 2. Protect the Software (PS), 3. Produce Well-Secured Software (PW), and 4. Respond to Vulnerabilities (RV)\",\n      \"cited\": [1, 6],\n      \"supported_by_cited\": true,\n      \"supported_by_any\": true\n    }\n  ],\n  \"correctness\": \"correct\",\n  \"reason\": \"The answer correctly lists all four SSDF practice groups with their abbreviations, matching the reference exactly.\"\n}"
+   }
+  },
+  {
+   "id": "Q11",
+   "type": "list",
+   "answerable": true,
+   "question": "What are the four core functions of the NIST AI Risk Management Framework?",
+   "reference": "Govern, Map, Measure, and Manage.",
+   "raw": "ANSWER: The four core functions of the NIST AI Risk Management Framework are GOVERN, MAP, MEASURE, and MANAGE [1][3][9].",
+   "answer": "The four core functions of the NIST AI Risk Management Framework are GOVERN, MAP, MEASURE, and MANAGE [1][3][9].",
+   "abstained": false,
+   "note": "",
+   "withheld": null,
+   "cited": [
+    1,
+    3,
+    9
+   ],
+   "context": [
+    {
+     "n": 1,
+     "chunk_id": "AI-100-1#0008",
+     "doc": "AI-100-1",
+     "pages": [
+      7,
+      8
+     ]
+    },
+    {
+     "n": 2,
+     "chunk_id": "CSF-2.0#0029",
+     "doc": "CSF-2.0",
+     "pages": [
+      19,
+      20
+     ]
+    },
+    {
+     "n": 3,
+     "chunk_id": "AI-100-1#0040",
+     "doc": "AI-100-1",
+     "pages": [
+      24,
+      25
+     ]
+    },
+    {
+     "n": 4,
+     "chunk_id": "AI-100-1#0041",
+     "doc": "AI-100-1",
+     "pages": [
+      25,
+      26
+     ]
+    },
+    {
+     "n": 5,
+     "chunk_id": "AI-100-1#0073",
+     "doc": "AI-100-1",
+     "pages": [
+      43,
+      44
+     ]
+    },
+    {
+     "n": 6,
+     "chunk_id": "AI-100-1#0061",
+     "doc": "AI-100-1",
+     "pages": [
+      36,
+      37
+     ]
+    },
+    {
+     "n": 7,
+     "chunk_id": "AI-100-1#0009",
+     "doc": "AI-100-1",
+     "pages": [
+      8,
+      9
+     ]
+    },
+    {
+     "n": 8,
+     "chunk_id": "800-37r2#0254",
+     "doc": "800-37r2",
+     "pages": [
+      114,
+      115
+     ]
+    },
+    {
+     "n": 9,
+     "chunk_id": "AI-100-1#0043",
+     "doc": "AI-100-1",
+     "pages": [
+      27,
+      27
+     ]
+    },
+    {
+     "n": 10,
+     "chunk_id": "AI-100-1#0049",
+     "doc": "AI-100-1",
+     "pages": [
+      30,
+      30
+     ]
+    }
+   ],
+   "gold_covered": [
+    true
+   ],
+   "all_gold_in_context": true,
+   "any_gold_in_context": true,
+   "judge": {
+    "claims": [
+     {
+      "claim": "The four core functions of the NIST AI Risk Management Framework are GOVERN, MAP, MEASURE, and MANAGE",
+      "cited": [
+       1,
+       3,
+       9
+      ],
+      "supported_by_cited": true,
+      "supported_by_any": true
+     }
+    ],
+    "correctness": "correct",
+    "reason": "The answer correctly identifies all four core functions as stated in the reference and supported by the cited sources.",
+    "raw": "{\"claims\":[{\"claim\":\"The four core functions of the NIST AI Risk Management Framework are GOVERN, MAP, MEASURE, and MANAGE\",\"cited\":[1,3,9],\"supported_by_cited\":true,\"supported_by_any\":true}],\"correctness\":\"correct\",\"reason\":\"The answer correctly identifies all four core functions as stated in the reference and supported by the cited sources.\"}"
+   }
+  },
+  {
+   "id": "Q12",
+   "type": "numeric",
+   "answerable": true,
+   "question": "In FIPS 203, which ML-KEM parameter set is associated with security category 3?",
+   "reference": "ML-KEM-768.",
+   "raw": "ANSWER: ML-KEM-768 is associated with security category 3 [5].",
+   "answer": "ML-KEM-768 is associated with security category 3 [5].",
+   "abstained": false,
+   "note": "",
+   "withheld": null,
+   "cited": [
+    5
+   ],
+   "context": [
+    {
+     "n": 1,
+     "chunk_id": "FIPS-203#0038",
+     "doc": "FIPS-203",
+     "pages": [
+      23,
+      23
+     ]
+    },
+    {
+     "n": 2,
+     "chunk_id": "FIPS-203#0092",
+     "doc": "FIPS-203",
+     "pages": [
+      48,
+      48
+     ]
+    },
+    {
+     "n": 3,
+     "chunk_id": "FIPS-203#0084",
+     "doc": "FIPS-203",
+     "pages": [
+      44,
+      44
+     ]
+    },
+    {
+     "n": 4,
+     "chunk_id": "FIPS-203#0091",
+     "doc": "FIPS-203",
+     "pages": [
+      48,
+      48
+     ]
+    },
+    {
+     "n": 5,
+     "chunk_id": "FIPS-203#0093",
+     "doc": "FIPS-203",
+     "pages": [
+      48,
+      49
+     ]
+    },
+    {
+     "n": 6,
+     "chunk_id": "FIPS-203#0009",
+     "doc": "FIPS-203",
+     "pages": [
+      9,
+      10
+     ]
+    },
+    {
+     "n": 7,
+     "chunk_id": "FIPS-203#0037",
+     "doc": "FIPS-203",
+     "pages": [
+      22,
+      23
+     ]
+    },
+    {
+     "n": 8,
+     "chunk_id": "FIPS-203#0010",
+     "doc": "FIPS-203",
+     "pages": [
+      10,
+      10
+     ]
+    },
+    {
+     "n": 9,
+     "chunk_id": "FIPS-203#0001",
+     "doc": "FIPS-203",
+     "pages": [
+      2,
+      4
+     ]
+    },
+    {
+     "n": 10,
+     "chunk_id": "FIPS-203#0033",
+     "doc": "FIPS-203",
+     "pages": [
+      21,
+      21
+     ]
+    }
+   ],
+   "gold_covered": [
+    true
+   ],
+   "all_gold_in_context": true,
+   "any_gold_in_context": true,
+   "judge": {
+    "claims": [
+     {
+      "claim": "ML-KEM-768 is associated with security category 3",
+      "cited": [
+       5
+      ],
+      "supported_by_cited": true,
+      "supported_by_any": true
+     }
+    ],
+    "correctness": "correct",
+    "reason": "The answer correctly identifies ML-KEM-768 as the parameter set associated with security category 3, matching the reference.",
+    "raw": "{\"claims\":[{\"claim\":\"ML-KEM-768 is associated with security category 3\",\"cited\":[5],\"supported_by_cited\":true,\"supported_by_any\":true}],\"correctness\":\"correct\",\"reason\":\"The answer correctly identifies ML-KEM-768 as the parameter set associated with security category 3, matching the reference.\"}"
+   }
+  },
+  {
+   "id": "Q13",
+   "type": "list",
+   "answerable": true,
+   "question": "Which classes of attacks against predictive AI (PredAI) systems does NIST AI 100-2 E2025 cover?",
+   "reference": "Evasion, poisoning, and privacy attacks.",
+   "raw": "ANSWER: NIST AI 100-2 E2025 covers evasion, poisoning, and privacy attacks for PredAI systems [1][2][3][4][5][6][7][8][9][10].",
+   "answer": "NIST AI 100-2 E2025 covers evasion, poisoning, and privacy attacks for PredAI systems [1][2][3][4][5][6][7][8][9][10].",
+   "abstained": false,
+   "note": "",
+   "withheld": null,
+   "cited": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "context": [
+    {
+     "n": 1,
+     "chunk_id": "AI-100-2e2025#0017",
+     "doc": "AI-100-2e2025",
+     "pages": [
+      15,
+      16
+     ]
+    },
+    {
+     "n": 2,
+     "chunk_id": "AI-100-2e2025#0012",
+     "doc": "AI-100-2e2025",
+     "pages": [
+      14,
+      14
+     ]
+    },
+    {
+     "n": 3,
+     "chunk_id": "AI-100-2e2025#0086",
+     "doc": "AI-100-2e2025",
+     "pages": [
+      47,
+      48
+     ]
+    },
+    {
+     "n": 4,
+     "chunk_id": "AI-100-2e2025#0018",
+     "doc": "AI-100-2e2025",
+     "pages": [
+      16,
+      17
+     ]
+    },
+    {
+     "n": 5,
+     "chunk_id": "AI-100-2e2025#0008",
+     "doc": "AI-100-2e2025",
+     "pages": [
+      11,
+      12
+     ]
+    },
+    {
+     "n": 6,
+     "chunk_id": "AI-100-2e2025#0001",
+     "doc": "AI-100-2e2025",
+     "pages": [
+      3,
+      3
+     ]
+    },
+    {
+     "n": 7,
+     "chunk_id": "AI-100-2e2025#0016",
+     "doc": "AI-100-2e2025",
+     "pages": [
+      15,
+      15
+     ]
+    },
+    {
+     "n": 8,
+     "chunk_id": "AI-100-2e2025#0009",
+     "doc": "AI-100-2e2025",
+     "pages": [
+      12,
+      12
+     ]
+    },
+    {
+     "n": 9,
+     "chunk_id": "AI-100-2e2025#0015",
+     "doc": "AI-100-2e2025",
+     "pages": [
+      14,
+      15
+     ]
+    },
+    {
+     "n": 10,
+     "chunk_id": "AI-100-2e2025#0006",
+     "doc": "AI-100-2e2025",
+     "pages": [
+      9,
+      10
+     ]
+    }
+   ],
+   "gold_covered": [
+    true
+   ],
+   "all_gold_in_context": true,
+   "any_gold_in_context": true,
+   "judge": {
+    "claims": [
+     {
+      "claim": "NIST AI 100-2 E2025 covers evasion, poisoning, and privacy attacks for PredAI systems",
+      "cited": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10
+      ],
+      "supported_by_cited": true,
+      "supported_by_any": true
+     }
+    ],
+    "correctness": "correct",
+    "reason": "The answer correctly identifies the three attack classes for PredAI systems as stated in the sources.",
+    "raw": "{\"claims\":[{\"claim\":\"NIST AI 100-2 E2025 covers evasion, poisoning, and privacy attacks for PredAI systems\",\"cited\":[1,2,3,4,5,6,7,8,9,10],\"supported_by_cited\":true,\"supported_by_any\":true}],\"correctness\":\"correct\",\"reason\":\"The answer correctly identifies the three attack classes for PredAI systems as stated in the sources.\"}"
+   }
+  },
+  {
+   "id": "Q14",
+   "type": "list",
+   "answerable": true,
+   "question": "What are the primary classes of detection methodologies used by IDPS technologies in SP 800-94?",
+   "reference": "Signature-based, anomaly-based, and stateful protocol analysis.",
+   "raw": "ANSWER: The primary classes of detection methodologies used by IDPS technologies are signature-based, anomaly-based, and stateful protocol analysis [1][4][9].",
+   "answer": "The primary classes of detection methodologies used by IDPS technologies are signature-based, anomaly-based, and stateful protocol analysis [1][4][9].",
+   "abstained": false,
+   "note": "",
+   "withheld": null,
+   "cited": [
+    1,
+    4,
+    9
+   ],
+   "context": [
+    {
+     "n": 1,
+     "chunk_id": "800-94#0022",
+     "doc": "800-94",
+     "pages": [
+      17,
+      18
+     ]
+    },
+    {
+     "n": 2,
+     "chunk_id": "800-94#0040",
+     "doc": "800-94",
+     "pages": [
+      23,
+      23
+     ]
+    },
+    {
+     "n": 3,
+     "chunk_id": "800-94#0011",
+     "doc": "800-94",
+     "pages": [
+      13,
+      13
+     ]
+    },
+    {
+     "n": 4,
+     "chunk_id": "800-94#0038",
+     "doc": "800-94",
+     "pages": [
+      21,
+      22
+     ]
+    },
+    {
+     "n": 5,
+     "chunk_id": "800-94#0012",
+     "doc": "800-94",
+     "pages": [
+      13,
+      15
+     ]
+    },
+    {
+     "n": 6,
+     "chunk_id": "800-94#0006",
+     "doc": "800-94",
+     "pages": [
+      9,
+      10
+     ]
+    },
+    {
+     "n": 7,
+     "chunk_id": "800-94#0000",
+     "doc": "800-94",
+     "pages": [
+      1,
+      3
+     ]
+    },
+    {
+     "n": 8,
+     "chunk_id": "800-94#0251",
+     "doc": "800-94",
+     "pages": [
+      106,
+      106
+     ]
+    },
+    {
+     "n": 9,
+     "chunk_id": "800-94#0023",
+     "doc": "800-94",
+     "pages": [
+      18,
+      18
+     ]
+    },
+    {
+     "n": 10,
+     "chunk_id": "800-94#0193",
+     "doc": "800-94",
+     "pages": [
+      85,
+      85
+     ]
+    }
+   ],
+   "gold_covered": [
+    true
+   ],
+   "all_gold_in_context": true,
+   "any_gold_in_context": true,
+   "judge": {
+    "claims": [
+     {
+      "claim": "The primary classes of detection methodologies used by IDPS technologies are signature-based, anomaly-based, and stateful protocol analysis.",
+      "cited": [
+       1,
+       4,
+       9
+      ],
+      "supported_by_cited": true,
+      "supported_by_any": true
+     }
+    ],
+    "correctness": "correct",
+    "reason": "The answer correctly lists all three primary detection methodology classes as stated in the reference and supported by the cited sources.",
+    "raw": "{\"claims\":[{\"claim\":\"The primary classes of detection methodologies used by IDPS technologies are signature-based, anomaly-based, and stateful protocol analysis.\",\"cited\":[1,4,9],\"supported_by_cited\":true,\"supported_by_any\":true}],\"correctness\":\"correct\",\"reason\":\"The answer correctly lists all three primary detection methodology classes as stated in the reference and supported by the cited sources.\"}"
+   }
+  },
+  {
+   "id": "Q15",
+   "type": "definition",
+   "answerable": true,
+   "question": "In SP 800-122, what does the 'identifiability' factor mean when determining the PII confidentiality impact level?",
+   "reference": "How easily PII can be used to identify specific individuals; for example an SSN uniquely identifies a person whereas a telephone area code identifies a set of people.",
+   "raw": "ANSWER: The identifiability factor means that organizations should evaluate how easily PII can be used to identify specific individuals, where PII that uniquely and directly identifies an individual (such as SSN or fingerprints) may warrant a higher impact level than PII that only indirectly identifies or cannot identify on its own (such as ZIP codes or area codes) [2][3].",
+   "answer": "The identifiability factor means that organizations should evaluate how easily PII can be used to identify specific individuals, where PII that uniquely and directly identifies an individual (such as SSN or fingerprints) may warrant a higher impact level than PII that only indirectly identifies or cannot identify on its own (such as ZIP codes or area codes) [2][3].",
+   "abstained": false,
+   "note": "",
+   "withheld": null,
+   "cited": [
+    2,
+    3
+   ],
+   "context": [
+    {
+     "n": 1,
+     "chunk_id": "800-122#0007",
+     "doc": "800-122",
+     "pages": [
+      8,
+      8
+     ]
+    },
+    {
+     "n": 2,
+     "chunk_id": "800-122#0035",
+     "doc": "800-122",
+     "pages": [
+      18,
+      19
+     ]
+    },
+    {
+     "n": 3,
+     "chunk_id": "800-122#0029",
+     "doc": "800-122",
+     "pages": [
+      17,
+      17
+     ]
+    },
+    {
+     "n": 4,
+     "chunk_id": "800-122#0034",
+     "doc": "800-122",
+     "pages": [
+      18,
+      18
+     ]
+    },
+    {
+     "n": 5,
+     "chunk_id": "800-122#0044",
+     "doc": "800-122",
+     "pages": [
+      21,
+      21
+     ]
+    },
+    {
+     "n": 6,
+     "chunk_id": "800-122#0091",
+     "doc": "800-122",
+     "pages": [
+      38,
+      38
+     ]
+    },
+    {
+     "n": 7,
+     "chunk_id": "800-122#0030",
+     "doc": "800-122",
+     "pages": [
+      17,
+      17
+     ]
+    },
+    {
+     "n": 8,
+     "chunk_id": "800-122#0125",
+     "doc": "800-122",
+     "pages": [
+      53,
+      53
+     ]
+    },
+    {
+     "n": 9,
+     "chunk_id": "800-122#0017",
+     "doc": "800-122",
+     "pages": [
+      11,
+      13
+     ]
+    },
+    {
+     "n": 10,
+     "chunk_id": "800-122#0087",
+     "doc": "800-122",
+     "pages": [
+      37,
+      37
+     ]
+    }
+   ],
+   "gold_covered": [
+    true
+   ],
+   "all_gold_in_context": true,
+   "any_gold_in_context": true,
+   "judge": {
+    "claims": [
+     {
+      "claim": "The identifiability factor means that organizations should evaluate how easily PII can be used to identify specific individuals",
+      "cited": [
+       2,
+       3
+      ],
+      "supported_by_cited": true,
+      "supported_by_any": true
+     },
+     {
+      "claim": "PII that uniquely and directly identifies an individual (such as SSN or fingerprints) may warrant a higher impact level than PII that only indirectly identifies or cannot identify on its own (such as ZIP codes or area codes)",
+      "cited": [
+       2,
+       3
+      ],
+      "supported_by_cited": true,
+      "supported_by_any": true
+     }
+    ],
+    "correctness": "correct",
+    "reason": "The answer accurately captures the definition and examples of the identifiability factor from the sources, matching the reference answer's key points.",
+    "raw": "{\n  \"claims\": [\n    {\n      \"claim\": \"The identifiability factor means that organizations should evaluate how easily PII can be used to identify specific individuals\",\n      \"cited\": [2, 3],\n      \"supported_by_cited\": true,\n      \"supported_by_any\": true\n    },\n    {\n      \"claim\": \"PII that uniquely and directly identifies an individual (such as SSN or fingerprints) may warrant a higher impact level than PII that only indirectly identifies or cannot identify on its own (such as ZIP codes or area codes)\",\n      \"cited\": [2, 3],\n      \"supported_by_cited\": true,\n      \"supported_by_any\": true\n    }\n  ],\n  \"correctness\": \"correct\",\n  \"reason\": \"The answer accurately captures the definition and examples of the identifiability factor from the sources, matching the reference answer's key points.\"\n}"
+   }
+  },
+  {
+   "id": "Q16",
+   "type": "numeric",
+   "answerable": true,
+   "question": "Into how many families are the controls in SP 800-53 Rev. 5 organized?",
+   "reference": "20 families.",
+   "raw": "ANSWER: The controls in SP 800-53 Rev. 5 are organized into 20 families [7].",
+   "answer": "The controls in SP 800-53 Rev. 5 are organized into 20 families [7].",
+   "abstained": false,
+   "note": "",
+   "withheld": null,
+   "cited": [
+    7
+   ],
+   "context": [
+    {
+     "n": 1,
+     "chunk_id": "800-146#0159",
+     "doc": "800-146",
+     "pages": [
+      70,
+      71
+     ]
+    },
+    {
+     "n": 2,
+     "chunk_id": "800-18r1#0055",
+     "doc": "800-18r1",
+     "pages": [
+      31,
+      32
+     ]
+    },
+    {
+     "n": 3,
+     "chunk_id": "800-100#0237",
+     "doc": "800-100",
+     "pages": [
+      120,
+      122
+     ]
+    },
+    {
+     "n": 4,
+     "chunk_id": "800-18r1#0056",
+     "doc": "800-18r1",
+     "pages": [
+      32,
+      32
+     ]
+    },
+    {
+     "n": 5,
+     "chunk_id": "800-161r1#0323",
+     "doc": "800-161r1",
+     "pages": [
+      165,
+      165
+     ]
+    },
+    {
+     "n": 6,
+     "chunk_id": "800-161r1#0141",
+     "doc": "800-161r1",
+     "pages": [
+      76,
+      76
+     ]
+    },
+    {
+     "n": 7,
+     "chunk_id": "800-53r5#0055",
+     "doc": "800-53r5",
+     "pages": [
+      35,
+      35
+     ]
+    },
+    {
+     "n": 8,
+     "chunk_id": "800-161r1#0143",
+     "doc": "800-161r1",
+     "pages": [
+      76,
+      77
+     ]
+    },
+    {
+     "n": 9,
+     "chunk_id": "800-171r3#0015",
+     "doc": "800-171r3",
+     "pages": [
+      13,
+      13
+     ]
+    },
+    {
+     "n": 10,
+     "chunk_id": "800-53r5#0992",
+     "doc": "800-53r5",
+     "pages": [
+      459,
+      461
+     ]
+    }
+   ],
+   "gold_covered": [
+    true
+   ],
+   "all_gold_in_context": true,
+   "any_gold_in_context": true,
+   "judge": {
+    "claims": [
+     {
+      "claim": "The controls in SP 800-53 Rev. 5 are organized into 20 families.",
+      "cited": [
+       7
+      ],
+      "supported_by_cited": true,
+      "supported_by_any": true
+     }
+    ],
+    "correctness": "correct",
+    "reason": "The answer correctly states the number of control families in SP 800-53 Rev. 5 as 20, matching the reference.",
+    "raw": "{\"claims\":[{\"claim\":\"The controls in SP 800-53 Rev. 5 are organized into 20 families.\",\"cited\":[7],\"supported_by_cited\":true,\"supported_by_any\":true}],\"correctness\":\"correct\",\"reason\":\"The answer correctly states the number of control families in SP 800-53 Rev. 5 as 20, matching the reference.\"}"
+   }
+  },
+  {
+   "id": "Q17",
+   "type": "control-lookup",
+   "answerable": true,
+   "question": "What must the incident handling capability required by control IR-4 in SP 800-53 Rev. 5 include?",
+   "reference": "It must be consistent with the incident response plan and include preparation, detection and analysis, containment, eradication, and recovery.",
+   "raw": "ANSWER: The incident handling capability required by IR-4 must include preparation, detection and analysis, containment, eradication, and recovery; coordination with contingency planning activities; incorporation of lessons learned into procedures, training, and testing; and comparable and predictable rigor, intensity, scope, and results across the organization [9][10].",
+   "answer": "The incident handling capability required by IR-4 must include preparation, detection and analysis, containment, eradication, and recovery; coordination with contingency planning activities; incorporation of lessons learned into procedures, training, and testing; and comparable and predictable rigor, intensity, scope, and results across the organization [9][10].",
+   "abstained": false,
+   "note": "",
+   "withheld": null,
+   "cited": [
+    9,
+    10
+   ],
+   "context": [
+    {
+     "n": 1,
+     "chunk_id": "800-53r5#0399",
+     "doc": "800-53r5",
+     "pages": [
+      183,
+      184
+     ]
+    },
+    {
+     "n": 2,
+     "chunk_id": "800-53B#0075",
+     "doc": "800-53B",
+     "pages": [
+      44,
+      46
+     ]
+    },
+    {
+     "n": 3,
+     "chunk_id": "800-53r5#1002",
+     "doc": "800-53r5",
+     "pages": [
+      469,
+      470
+     ]
+    },
+    {
+     "n": 4,
+     "chunk_id": "800-53Ar5#0424",
+     "doc": "800-53Ar5",
+     "pages": [
+      295,
+      296
+     ]
+    },
+    {
+     "n": 5,
+     "chunk_id": "800-172#0115",
+     "doc": "800-172",
+     "pages": [
+      67,
+      70
+     ]
+    },
+    {
+     "n": 6,
+     "chunk_id": "800-53Ar5#0419",
+     "doc": "800-53Ar5",
+     "pages": [
+      291,
+      292
+     ]
+    },
+    {
+     "n": 7,
+     "chunk_id": "800-53r5#0387",
+     "doc": "800-53r5",
+     "pages": [
+      178,
+      178
+     ]
+    },
+    {
+     "n": 8,
+     "chunk_id": "800-53r5#0391",
+     "doc": "800-53r5",
+     "pages": [
+      180,
+      180
+     ]
+    },
+    {
+     "n": 9,
+     "chunk_id": "800-53r5#0388",
+     "doc": "800-53r5",
+     "pages": [
+      178,
+      179
+     ]
+    },
+    {
+     "n": 10,
+     "chunk_id": "800-53r5#0389",
+     "doc": "800-53r5",
+     "pages": [
+      179,
+      179
+     ]
+    }
+   ],
+   "gold_covered": [
+    true
+   ],
+   "all_gold_in_context": true,
+   "any_gold_in_context": true,
+   "judge": {
+    "claims": [
+     {
+      "claim": "The incident handling capability required by IR-4 must include preparation, detection and analysis, containment, eradication, and recovery",
+      "cited": [
+       9,
+       10
+      ],
+      "supported_by_cited": true,
+      "supported_by_any": true
+     },
+     {
+      "claim": "The incident handling capability must coordinate incident handling activities with contingency planning activities",
+      "cited": [
+       9,
+       10
+      ],
+      "supported_by_cited": true,
+      "supported_by_any": true
+     },
+     {
+      "claim": "The incident handling capability must incorporate lessons learned from ongoing incident handling activities into incident response procedures, training, and testing, and implement the resulting changes accordingly",
+      "cited": [
+       9,
+       10
+      ],
+      "supported_by_cited": true,
+      "supported_by_any": true
+     },
+     {
+      "claim": "The incident handling capability must ensure the rigor, intensity, scope, and results of incident handling activities are comparable and predictable across the organization",
+      "cited": [
+       9,
+       10
+      ],
+      "supported_by_cited": true,
+      "supported_by_any": true
+     }
+    ],
+    "correctness": "correct",
+    "reason": "The answer accurately captures all key components of IR-4 from the sources, matching the reference's core requirements while including additional mandated elements from the control text.",
+    "raw": "{\"claims\":[{\"claim\":\"The incident handling capability required by IR-4 must include preparation, detection and analysis, containment, eradication, and recovery\",\"cited\":[9,10],\"supported_by_cited\":true,\"supported_by_any\":true},{\"claim\":\"The incident handling capability must coordinate incident handling activities with contingency planning activities\",\"cited\":[9,10],\"supported_by_cited\":true,\"supported_by_any\":true},{\"claim\":\"The incident handling capability must incorporate lessons learned from ongoing incident handling activities into incident response procedures, training, and testing, and implement the resulting changes accordingly\",\"cited\":[9,10],\"supported_by_cited\":true,\"supported_by_any\":true},{\"claim\":\"The incident handling capability must ensure the rigor, intensity, scope, and results of incident handling activities are comparable and predictable across the organization\",\"cited\":[9,10],\"supported_by_cited\":true,\"supported_by_any\":true}],\"correctness\":\"correct\",\"reason\":\"The answer accurately captures all key components of IR-4 from the sources, matching the reference's core requirements while including additional mandated elements from the control text.\"}"
+   }
+  },
+  {
+   "id": "Q18",
+   "type": "control-lookup",
+   "answerable": true,
+   "question": "When must system media be sanitized according to control MP-6 in SP 800-53 Rev. 5?",
+   "reference": "Prior to disposal, release out of organizational control, or release for reuse.",
+   "raw": "System media must be sanitized prior to disposal, prior to release from organizational control, and prior to release for reuse [2][3].",
+   "answer": "System media must be sanitized prior to disposal, prior to release from organizational control, and prior to release for reuse [2][3].",
+   "abstained": false,
+   "note": "format_violation",
+   "withheld": null,
+   "cited": [
+    2,
+    3
+   ],
+   "context": [
+    {
+     "n": 1,
+     "chunk_id": "800-53r5#1004",
+     "doc": "800-53r5",
+     "pages": [
+      472,
+      473
+     ]
+    },
+    {
+     "n": 2,
+     "chunk_id": "800-53Ar5#0471",
+     "doc": "800-53Ar5",
+     "pages": [
+      333,
+      334
+     ]
+    },
+    {
+     "n": 3,
+     "chunk_id": "800-53Ar5#0470",
+     "doc": "800-53Ar5",
+     "pages": [
+      332,
+      333
+     ]
+    },
+    {
+     "n": 4,
+     "chunk_id": "800-53r5#0440",
+     "doc": "800-53r5",
+     "pages": [
+      203,
+      203
+     ]
+    },
+    {
+     "n": 5,
+     "chunk_id": "800-53B#0077",
+     "doc": "800-53B",
+     "pages": [
+      47,
+      47
+     ]
+    },
+    {
+     "n": 6,
+     "chunk_id": "800-53r5#0443",
+     "doc": "800-53r5",
+     "pages": [
+      204,
+      204
+     ]
+    },
+    {
+     "n": 7,
+     "chunk_id": "800-53B#0078",
+     "doc": "800-53B",
+     "pages": [
+      47,
+      48
+     ]
+    },
+    {
+     "n": 8,
+     "chunk_id": "800-161r1#0249",
+     "doc": "800-161r1",
+     "pages": [
+      126,
+      127
+     ]
+    },
+    {
+     "n": 9,
+     "chunk_id": "800-53Ar5#0474",
+     "doc": "800-53Ar5",
+     "pages": [
+      335,
+      336
+     ]
+    },
+    {
+     "n": 10,
+     "chunk_id": "800-53r5#0430",
+     "doc": "800-53r5",
+     "pages": [
+      198,
+      199
+     ]
+    }
+   ],
+   "gold_covered": [
+    false
+   ],
+   "all_gold_in_context": false,
+   "any_gold_in_context": false,
+   "judge": {
+    "claims": [
+     {
+      "claim": "System media must be sanitized prior to disposal",
+      "cited": [
+       2,
+       3
+      ],
+      "supported_by_cited": true,
+      "supported_by_any": true
+     },
+     {
+      "claim": "System media must be sanitized prior to release from organizational control",
+      "cited": [
+       2,
+       3
+      ],
+      "supported_by_cited": true,
+      "supported_by_any": true
+     },
+     {
+      "claim": "System media must be sanitized prior to release for reuse",
+      "cited": [
+       2,
+       3
+      ],
+      "supported_by_cited": true,
+      "supported_by_any": true
+     }
+    ],
+    "correctness": "correct",
+    "reason": "The answer correctly identifies all three conditions under which MP-6 requires media sanitization, matching the reference answer.",
+    "raw": "{\"claims\":[{\"claim\":\"System media must be sanitized prior to disposal\",\"cited\":[2,3],\"supported_by_cited\":true,\"supported_by_any\":true},{\"claim\":\"System media must be sanitized prior to release from organizational control\",\"cited\":[2,3],\"supported_by_cited\":true,\"supported_by_any\":true},{\"claim\":\"System media must be sanitized prior to release for reuse\",\"cited\":[2,3],\"supported_by_cited\":true,\"supported_by_any\":true}],\"correctness\":\"correct\",\"reason\":\"The answer correctly identifies all three conditions under which MP-6 requires media sanitization, matching the reference answer.\"}"
+   }
+  },
+  {
+   "id": "Q19",
+   "type": "control-lookup",
+   "answerable": true,
+   "question": "What does the AC-2 account management control in SP 800-53 Rev. 5 require regarding the types of accounts allowed and account managers?",
+   "reference": "Define and document the types of accounts allowed and specifically prohibited for use within the system, and assign account managers.",
+   "raw": "ANSWER: The AC-2 account management control requires defining and documenting the types of accounts allowed and specifically prohibited for use within the system, and assigning account managers [1].",
+   "answer": "The AC-2 account management control requires defining and documenting the types of accounts allowed and specifically prohibited for use within the system, and assigning account managers [1].",
+   "abstained": false,
+   "note": "",
+   "withheld": null,
+   "cited": [
+    1
+   ],
+   "context": [
+    {
+     "n": 1,
+     "chunk_id": "800-53r5#0079",
+     "doc": "800-53r5",
+     "pages": [
+      45,
+      46
+     ]
+    },
+    {
+     "n": 2,
+     "chunk_id": "800-53B#0059",
+     "doc": "800-53B",
+     "pages": [
+      30,
+      31
+     ]
+    },
+    {
+     "n": 3,
+     "chunk_id": "800-137#0067",
+     "doc": "800-137",
+     "pages": [
+      34,
+      34
+     ]
+    },
+    {
+     "n": 4,
+     "chunk_id": "800-53Ar5#0115",
+     "doc": "800-53Ar5",
+     "pages": [
+      52,
+      53
+     ]
+    },
+    {
+     "n": 5,
+     "chunk_id": "800-82r3#0413",
+     "doc": "800-82r3",
+     "pages": [
+      245,
+      246
+     ]
+    },
+    {
+     "n": 6,
+     "chunk_id": "800-53r5#0987",
+     "doc": "800-53r5",
+     "pages": [
+      455,
+      456
+     ]
+    },
+    {
+     "n": 7,
+     "chunk_id": "800-171r3#0163",
+     "doc": "800-171r3",
+     "pages": [
+      103,
+      104
+     ]
+    },
+    {
+     "n": 8,
+     "chunk_id": "800-53r5#0082",
+     "doc": "800-53r5",
+     "pages": [
+      47,
+      47
+     ]
+    },
+    {
+     "n": 9,
+     "chunk_id": "800-137#0068",
+     "doc": "800-137",
+     "pages": [
+      34,
+      34
+     ]
+    },
+    {
+     "n": 10,
+     "chunk_id": "800-53r5#0122",
+     "doc": "800-53r5",
+     "pages": [
+      63,
+      63
+     ]
+    }
+   ],
+   "gold_covered": [
+    true
+   ],
+   "all_gold_in_context": true,
+   "any_gold_in_context": true,
+   "judge": {
+    "claims": [
+     {
+      "claim": "The AC-2 account management control requires defining and documenting the types of accounts allowed and specifically prohibited for use within the system",
+      "cited": [
+       1
+      ],
+      "supported_by_cited": true,
+      "supported_by_any": true
+     },
+     {
+      "claim": "The AC-2 account management control requires assigning account managers",
+      "cited": [
+       1
+      ],
+      "supported_by_cited": true,
+      "supported_by_any": true
+     }
+    ],
+    "correctness": "correct",
+    "reason": "The answer accurately captures the two key requirements from AC-2 control parts a and b as stated in the reference.",
+    "raw": "{\"claims\":[{\"claim\":\"The AC-2 account management control requires defining and documenting the types of accounts allowed and specifically prohibited for use within the system\",\"cited\":[1],\"supported_by_cited\":true,\"supported_by_any\":true},{\"claim\":\"The AC-2 account management control requires assigning account managers\",\"cited\":[1],\"supported_by_cited\":true,\"supported_by_any\":true}],\"correctness\":\"correct\",\"reason\":\"The answer accurately captures the two key requirements from AC-2 control parts a and b as stated in the reference.\"}"
+   }
+  },
+  {
+   "id": "Q20",
+   "type": "definition",
+   "answerable": true,
+   "question": "Which concepts does SP 800-63-3 use in place of a single 'level of assurance' (LOA)?",
+   "reference": "Separate levels for identity assurance (IAL), authenticator assurance (AAL), and federation assurance (FAL), selected as distinct options.",
+   "raw": "ANSWER: SP 800-63-3 uses Identity Assurance Level (IAL), Authentication Assurance Level (AAL), and Federation Assurance Level (FAL) as distinct components in place of a single ordinal level of assurance (LOA) [1][2][7][8].",
+   "answer": "SP 800-63-3 uses Identity Assurance Level (IAL), Authentication Assurance Level (AAL), and Federation Assurance Level (FAL) as distinct components in place of a single ordinal level of assurance (LOA) [1][2][7][8].",
+   "abstained": false,
+   "note": "",
+   "withheld": null,
+   "cited": [
+    1,
+    2,
+    7,
+    8
+   ],
+   "context": [
+    {
+     "n": 1,
+     "chunk_id": "800-63-3#0018",
+     "doc": "800-63-3",
+     "pages": [
+      15,
+      16
+     ]
+    },
+    {
+     "n": 2,
+     "chunk_id": "800-63-3#0026",
+     "doc": "800-63-3",
+     "pages": [
+      19,
+      20
+     ]
+    },
+    {
+     "n": 3,
+     "chunk_id": "800-63-4#0150",
+     "doc": "800-63-4",
+     "pages": [
+      95,
+      95
+     ]
+    },
+    {
+     "n": 4,
+     "chunk_id": "800-63-4#0149",
+     "doc": "800-63-4",
+     "pages": [
+      94,
+      95
+     ]
+    },
+    {
+     "n": 5,
+     "chunk_id": "800-63-3#0058",
+     "doc": "800-63-3",
+     "pages": [
+      35,
+      36
+     ]
+    },
+    {
+     "n": 6,
+     "chunk_id": "800-63-4#0012",
+     "doc": "800-63-4",
+     "pages": [
+      13,
+      13
+     ]
+    },
+    {
+     "n": 7,
+     "chunk_id": "800-63-3#0008",
+     "doc": "800-63-3",
+     "pages": [
+      7,
+      8
+     ]
+    },
+    {
+     "n": 8,
+     "chunk_id": "800-63-3#0047",
+     "doc": "800-63-3",
+     "pages": [
+      30,
+      31
+     ]
+    },
+    {
+     "n": 9,
+     "chunk_id": "800-63-3#0019",
+     "doc": "800-63-3",
+     "pages": [
+      16,
+      16
+     ]
+    },
+    {
+     "n": 10,
+     "chunk_id": "800-63-3#0020",
+     "doc": "800-63-3",
+     "pages": [
+      16,
+      17
+     ]
+    }
+   ],
+   "gold_covered": [
+    true
+   ],
+   "all_gold_in_context": true,
+   "any_gold_in_context": true,
+   "judge": {
+    "claims": [
+     {
+      "claim": "SP 800-63-3 uses Identity Assurance Level (IAL), Authentication Assurance Level (AAL), and Federation Assurance Level (FAL) as distinct components in place of a single ordinal level of assurance (LOA)",
+      "cited": [
+       1,
+       2,
+       7,
+       8
+      ],
+      "supported_by_cited": true,
+      "supported_by_any": true
+     }
+    ],
+    "correctness": "correct",
+    "reason": "The answer correctly identifies IAL, AAL, and FAL as the three distinct assurance levels that replace the single LOA concept, matching the reference.",
+    "raw": "{\"claims\":[{\"claim\":\"SP 800-63-3 uses Identity Assurance Level (IAL), Authentication Assurance Level (AAL), and Federation Assurance Level (FAL) as distinct components in place of a single ordinal level of assurance (LOA)\",\"cited\":[1,2,7,8],\"supported_by_cited\":true,\"supported_by_any\":true}],\"correctness\":\"correct\",\"reason\":\"The answer correctly identifies IAL, AAL, and FAL as the three distinct assurance levels that replace the single LOA concept, matching the reference.\"}"
+   }
+  },
+  {
+   "id": "Q21",
+   "type": "definition",
+   "answerable": true,
+   "question": "How does SP 800-63-4 characterize the confidence provided by Authenticator Assurance Level 3 (AAL3)?",
+   "reference": "Very high confidence that the claimant controls authenticators bound to the subscriber account; based on proof of possession of a key via a cryptographic protocol plus an activation factor or password.",
+   "raw": "ANSWER: SP 800-63-4 characterizes AAL3 as providing very high confidence that the claimant controls authenticators bound to the subscriber account, based on proof of possession of a key through a cryptographic protocol and either an activation factor or a password, using a public-key cryptographic authenticator with a non-exportable private key that provides phishing resistance [2].",
+   "answer": "SP 800-63-4 characterizes AAL3 as providing very high confidence that the claimant controls authenticators bound to the subscriber account, based on proof of possession of a key through a cryptographic protocol and either an activation factor or a password, using a public-key cryptographic authenticator with a non-exportable private key that provides phishing resistance [2].",
+   "abstained": false,
+   "note": "",
+   "withheld": null,
+   "cited": [
+    2
+   ],
+   "context": [
+    {
+     "n": 1,
+     "chunk_id": "800-63-3#0049",
+     "doc": "800-63-3",
+     "pages": [
+      32,
+      32
+     ]
+    },
+    {
+     "n": 2,
+     "chunk_id": "800-63-4#0070",
+     "doc": "800-63-4",
+     "pages": [
+      45,
+      46
+     ]
+    },
+    {
+     "n": 3,
+     "chunk_id": "800-63-3#0013",
+     "doc": "800-63-3",
+     "pages": [
+      10,
+      10
+     ]
+    },
+    {
+     "n": 4,
+     "chunk_id": "800-63-4#0067",
+     "doc": "800-63-4",
+     "pages": [
+      43,
+      44
+     ]
+    },
+    {
+     "n": 5,
+     "chunk_id": "800-63-4#0149",
+     "doc": "800-63-4",
+     "pages": [
+      94,
+      95
+     ]
+    },
+    {
+     "n": 6,
+     "chunk_id": "800-63-4#0071",
+     "doc": "800-63-4",
+     "pages": [
+      46,
+      47
+     ]
+    },
+    {
+     "n": 7,
+     "chunk_id": "800-63-3#0012",
+     "doc": "800-63-3",
+     "pages": [
+      9,
+      10
+     ]
+    },
+    {
+     "n": 8,
+     "chunk_id": "800-63-3#0065",
+     "doc": "800-63-3",
+     "pages": [
+      39,
+      39
+     ]
+    },
+    {
+     "n": 9,
+     "chunk_id": "800-63-3#0050",
+     "doc": "800-63-3",
+     "pages": [
+      32,
+      33
+     ]
+    },
+    {
+     "n": 10,
+     "chunk_id": "800-63-4#0013",
+     "doc": "800-63-4",
+     "pages": [
+      13,
+      14
+     ]
+    }
+   ],
+   "gold_covered": [
+    true
+   ],
+   "all_gold_in_context": true,
+   "any_gold_in_context": true,
+   "judge": {
+    "claims": [
+     {
+      "claim": "SP 800-63-4 characterizes AAL3 as providing very high confidence that the claimant controls authenticators bound to the subscriber account",
+      "cited": [
+       2
+      ],
+      "supported_by_cited": true,
+      "supported_by_any": true
+     },
+     {
+      "claim": "AAL3 is based on proof of possession of a key through a cryptographic protocol and either an activation factor or a password",
+      "cited": [
+       2
+      ],
+      "supported_by_cited": true,
+      "supported_by_any": true
+     },
+     {
+      "claim": "AAL3 uses a public-key cryptographic authenticator with a non-exportable private key that provides phishing resistance",
+      "cited": [
+       2
+      ],
+      "supported_by_cited": true,
+      "supported_by_any": true
+     }
+    ],
+    "correctness": "correct",
+    "reason": "All key facts from the reference are present in the answer and supported by the cited source.",
+    "raw": "{\"claims\":[{\"claim\":\"SP 800-63-4 characterizes AAL3 as providing very high confidence that the claimant controls authenticators bound to the subscriber account\",\"cited\":[2],\"supported_by_cited\":true,\"supported_by_any\":true},{\"claim\":\"AAL3 is based on proof of possession of a key through a cryptographic protocol and either an activation factor or a password\",\"cited\":[2],\"supported_by_cited\":true,\"supported_by_any\":true},{\"claim\":\"AAL3 uses a public-key cryptographic authenticator with a non-exportable private key that provides phishing resistance\",\"cited\":[2],\"supported_by_cited\":true,\"supported_by_any\":true}],\"correctness\":\"correct\",\"reason\":\"All key facts from the reference are present in the answer and supported by the cited source.\"}"
+   }
+  },
+  {
+   "id": "Q22",
+   "type": "list",
+   "answerable": true,
+   "question": "What are the first four steps of the contingency planning process in SP 800-34r1?",
+   "reference": "1. Develop the contingency planning policy; 2. Conduct the business impact analysis (BIA); 3. Identify preventive controls; 4. Create contingency strategies.",
+   "raw": "ANSWER: The first four steps of the contingency planning process in SP 800-34r1 are: 1. Develop the contingency planning policy statement, 2. Conduct the business impact analysis (BIA), 3. Identify preventive controls, and 4. Create contingency strategies [4].",
+   "answer": "The first four steps of the contingency planning process in SP 800-34r1 are: 1. Develop the contingency planning policy statement, 2. Conduct the business impact analysis (BIA), 3. Identify preventive controls, and 4. Create contingency strategies [4].",
+   "abstained": false,
+   "note": "",
+   "withheld": null,
+   "cited": [
+    4
+   ],
+   "context": [
+    {
+     "n": 1,
+     "chunk_id": "800-34r1#0020",
+     "doc": "800-34r1",
+     "pages": [
+      18,
+      18
+     ]
+    },
+    {
+     "n": 2,
+     "chunk_id": "800-34r1#0041",
+     "doc": "800-34r1",
+     "pages": [
+      27,
+      27
+     ]
+    },
+    {
+     "n": 3,
+     "chunk_id": "800-34r1#0021",
+     "doc": "800-34r1",
+     "pages": [
+      18,
+      18
+     ]
+    },
+    {
+     "n": 4,
+     "chunk_id": "800-34r1#0010",
+     "doc": "800-34r1",
+     "pages": [
+      13,
+      13
+     ]
+    },
+    {
+     "n": 5,
+     "chunk_id": "800-34r1#0237",
+     "doc": "800-34r1",
+     "pages": [
+      124,
+      124
+     ]
+    },
+    {
+     "n": 6,
+     "chunk_id": "800-34r1#0014",
+     "doc": "800-34r1",
+     "pages": [
+      15,
+      16
+     ]
+    },
+    {
+     "n": 7,
+     "chunk_id": "800-34r1#0040",
+     "doc": "800-34r1",
+     "pages": [
+      25,
+      27
+     ]
+    },
+    {
+     "n": 8,
+     "chunk_id": "800-34r1#0022",
+     "doc": "800-34r1",
+     "pages": [
+      18,
+      19
+     ]
+    },
+    {
+     "n": 9,
+     "chunk_id": "800-34r1#0042",
+     "doc": "800-34r1",
+     "pages": [
+      27,
+      28
+     ]
+    },
+    {
+     "n": 10,
+     "chunk_id": "800-34r1#0093",
+     "doc": "800-34r1",
+     "pages": [
+      48,
+      48
+     ]
+    }
+   ],
+   "gold_covered": [
+    true
+   ],
+   "all_gold_in_context": true,
+   "any_gold_in_context": true,
+   "judge": {
+    "claims": [
+     {
+      "claim": "The first four steps of the contingency planning process in SP 800-34r1 are: 1. Develop the contingency planning policy statement, 2. Conduct the business impact analysis (BIA), 3. Identify preventive controls, and 4. Create contingency strategies.",
+      "cited": [
+       4
+      ],
+      "supported_by_cited": true,
+      "supported_by_any": true
+     }
+    ],
+    "correctness": "correct",
+    "reason": "The answer matches the reference exactly, listing the first four steps in the correct order as stated in the sources.",
+    "raw": "{\"claims\":[{\"claim\":\"The first four steps of the contingency planning process in SP 800-34r1 are: 1. Develop the contingency planning policy statement, 2. Conduct the business impact analysis (BIA), 3. Identify preventive controls, and 4. Create contingency strategies.\",\"cited\":[4],\"supported_by_cited\":true,\"supported_by_any\":true}],\"correctness\":\"correct\",\"reason\":\"The answer matches the reference exactly, listing the first four steps in the correct order as stated in the sources.\"}"
+   }
+  },
+  {
+   "id": "Q23",
+   "type": "numeric",
+   "answerable": true,
+   "question": "How many steps does the Risk Management Framework in SP 800-37r2 have, and how does the first step differ from the rest?",
+   "reference": "Seven steps: a preparatory step to ensure organizations are ready to execute the process, plus six main steps.",
+   "raw": "ANSWER: The Risk Management Framework in SP 800-37r2 has seven steps, with the first step being Prepare, which is a preparatory step to ensure organizations are ready to execute the process, while the remaining six main steps are sequential tasks such as Categorize, Select, Implement, Authorize, and Monitor [3][6].",
+   "answer": "The Risk Management Framework in SP 800-37r2 has seven steps, with the first step being Prepare, which is a preparatory step to ensure organizations are ready to execute the process, while the remaining six main steps are sequential tasks such as Categorize, Select, Implement, Authorize, and Monitor [3][6].",
+   "abstained": false,
+   "note": "",
+   "withheld": null,
+   "cited": [
+    3,
+    6
+   ],
+   "context": [
+    {
+     "n": 1,
+     "chunk_id": "800-37r2#0045",
+     "doc": "800-37r2",
+     "pages": [
+      28,
+      29
+     ]
+    },
+    {
+     "n": 2,
+     "chunk_id": "800-37r2#0044",
+     "doc": "800-37r2",
+     "pages": [
+      28,
+      28
+     ]
+    },
+    {
+     "n": 3,
+     "chunk_id": "800-37r2#0042",
+     "doc": "800-37r2",
+     "pages": [
+      27,
+      27
+     ]
+    },
+    {
+     "n": 4,
+     "chunk_id": "800-37r2#0048",
+     "doc": "800-37r2",
+     "pages": [
+      29,
+      30
+     ]
+    },
+    {
+     "n": 5,
+     "chunk_id": "800-37r2#0047",
+     "doc": "800-37r2",
+     "pages": [
+      29,
+      29
+     ]
+    },
+    {
+     "n": 6,
+     "chunk_id": "800-37r2#0049",
+     "doc": "800-37r2",
+     "pages": [
+      30,
+      30
+     ]
+    },
+    {
+     "n": 7,
+     "chunk_id": "800-37r2#0090",
+     "doc": "800-37r2",
+     "pages": [
+      46,
+      47
+     ]
+    },
+    {
+     "n": 8,
+     "chunk_id": "800-37r2#0053",
+     "doc": "800-37r2",
+     "pages": [
+      31,
+      32
+     ]
+    },
+    {
+     "n": 9,
+     "chunk_id": "800-37r2#0141",
+     "doc": "800-37r2",
+     "pages": [
+      64,
+      65
+     ]
+    },
+    {
+     "n": 10,
+     "chunk_id": "800-37r2#0000",
+     "doc": "800-37r2",
+     "pages": [
+      1,
+      2
+     ]
+    }
+   ],
+   "gold_covered": [
+    true
+   ],
+   "all_gold_in_context": true,
+   "any_gold_in_context": true,
+   "judge": {
+    "claims": [
+     {
+      "claim": "The Risk Management Framework in SP 800-37r2 has seven steps",
+      "cited": [
+       3,
+       6
+      ],
+      "supported_by_cited": true,
+      "supported_by_any": true
+     },
+     {
+      "claim": "The first step is Prepare",
+      "cited": [
+       3,
+       6
+      ],
+      "supported_by_cited": true,
+      "supported_by_any": true
+     },
+     {
+      "claim": "Prepare is a preparatory step to ensure organizations are ready to execute the process",
+      "cited": [
+       3,
+       6
+      ],
+      "supported_by_cited": true,
+      "supported_by_any": true
+     },
+     {
+      "claim": "The remaining six main steps are sequential tasks such as Categorize, Select, Implement, Authorize, and Monitor",
+      "cited": [
+       3,
+       6
+      ],
+      "supported_by_cited": false,
+      "supported_by_any": false
+     }
+    ],
+    "correctness": "partial",
+    "reason": "The answer correctly identifies seven steps with Prepare as the first preparatory step, but incorrectly states the remaining six steps are sequential and lists only five of the six main steps (missing Assess).",
+    "raw": "{\"claims\":[{\"claim\":\"The Risk Management Framework in SP 800-37r2 has seven steps\",\"cited\":[3,6],\"supported_by_cited\":true,\"supported_by_any\":true},{\"claim\":\"The first step is Prepare\",\"cited\":[3,6],\"supported_by_cited\":true,\"supported_by_any\":true},{\"claim\":\"Prepare is a preparatory step to ensure organizations are ready to execute the process\",\"cited\":[3,6],\"supported_by_cited\":true,\"supported_by_any\":true},{\"claim\":\"The remaining six main steps are sequential tasks such as Categorize, Select, Implement, Authorize, and Monitor\",\"cited\":[3,6],\"supported_by_cited\":false,\"supported_by_any\":false}],\"correctness\":\"partial\",\"reason\":\"The answer correctly identifies seven steps with Prepare as the first preparatory step, but incorrectly states the remaining six steps are sequential and lists only five of the six main steps (missing Assess).\"}"
+   }
+  },
+  {
+   "id": "Q24",
+   "type": "numeric",
+   "answerable": true,
+   "question": "How many families of security requirements does SP 800-171 Rev. 3 define?",
+   "reference": "17 families.",
+   "raw": "ANSWER: SP 800-171 Rev. 3 defines 17 families of security requirements [2].",
+   "answer": "SP 800-171 Rev. 3 defines 17 families of security requirements [2].",
+   "abstained": false,
+   "note": "",
+   "withheld": null,
+   "cited": [
+    2
+   ],
+   "context": [
+    {
+     "n": 1,
+     "chunk_id": "800-172#0028",
+     "doc": "800-172",
+     "pages": [
+      19,
+      19
+     ]
+    },
+    {
+     "n": 2,
+     "chunk_id": "800-171r3#0015",
+     "doc": "800-171r3",
+     "pages": [
+      13,
+      13
+     ]
+    },
+    {
+     "n": 3,
+     "chunk_id": "800-172#0008",
+     "doc": "800-172",
+     "pages": [
+      8,
+      8
+     ]
+    },
+    {
+     "n": 4,
+     "chunk_id": "800-172#0029",
+     "doc": "800-172",
+     "pages": [
+      19,
+      20
+     ]
+    },
+    {
+     "n": 5,
+     "chunk_id": "800-146#0159",
+     "doc": "800-146",
+     "pages": [
+      70,
+      71
+     ]
+    },
+    {
+     "n": 6,
+     "chunk_id": "800-18r1#0055",
+     "doc": "800-18r1",
+     "pages": [
+      31,
+      32
+     ]
+    },
+    {
+     "n": 7,
+     "chunk_id": "800-172#0026",
+     "doc": "800-172",
+     "pages": [
+      18,
+      19
+     ]
+    },
+    {
+     "n": 8,
+     "chunk_id": "800-100#0237",
+     "doc": "800-100",
+     "pages": [
+      120,
+      122
+     ]
+    },
+    {
+     "n": 9,
+     "chunk_id": "800-172#0006",
+     "doc": "800-172",
+     "pages": [
+      5,
+      6
+     ]
+    },
+    {
+     "n": 10,
+     "chunk_id": "800-172#0096",
+     "doc": "800-172",
+     "pages": [
+      52,
+      53
+     ]
+    }
+   ],
+   "gold_covered": [
+    true
+   ],
+   "all_gold_in_context": true,
+   "any_gold_in_context": true,
+   "judge": {
+    "claims": [
+     {
+      "claim": "SP 800-171 Rev. 3 defines 17 families of security requirements",
+      "cited": [
+       2
+      ],
+      "supported_by_cited": true,
+      "supported_by_any": true
+     }
+    ],
+    "correctness": "correct",
+    "reason": "The answer correctly states the number of families as defined in the reference and supported by source 2.",
+    "raw": "{\"claims\":[{\"claim\":\"SP 800-171 Rev. 3 defines 17 families of security requirements\",\"cited\":[2],\"supported_by_cited\":true,\"supported_by_any\":true}],\"correctness\":\"correct\",\"reason\":\"The answer correctly states the number of families as defined in the reference and supported by source 2.\"}"
+   }
+  },
+  {
+   "id": "Q25",
+   "type": "definition",
+   "answerable": true,
+   "question": "What is the difference between log retention and log preservation in SP 800-92?",
+   "reference": "Retention is archiving logs on a regular basis as standard operations; preservation is keeping logs that would normally be discarded because they record activity of particular interest.",
+   "raw": "ANSWER: Log retention is archiving logs on a regular basis as part of standard operational activities, while log preservation is keeping logs that normally would be discarded because they contain records of activity of particular interest, typically in support of incident handling or investigations. [1][2]",
+   "answer": "Log retention is archiving logs on a regular basis as part of standard operational activities, while log preservation is keeping logs that normally would be discarded because they contain records of activity of particular interest, typically in support of incident handling or investigations. [1][2]",
+   "abstained": false,
+   "note": "",
+   "withheld": null,
+   "cited": [
+    1,
+    2
+   ],
+   "context": [
+    {
+     "n": 1,
+     "chunk_id": "800-92#0052",
+     "doc": "800-92",
+     "pages": [
+      29,
+      30
+     ]
+    },
+    {
+     "n": 2,
+     "chunk_id": "800-92#0143",
+     "doc": "800-92",
+     "pages": [
+      61,
+      62
+     ]
+    },
+    {
+     "n": 3,
+     "chunk_id": "800-92#0114",
+     "doc": "800-92",
+     "pages": [
+      52,
+      52
+     ]
+    },
+    {
+     "n": 4,
+     "chunk_id": "800-92#0131",
+     "doc": "800-92",
+     "pages": [
+      57,
+      57
+     ]
+    },
+    {
+     "n": 5,
+     "chunk_id": "800-61r2#0078",
+     "doc": "800-61r2",
+     "pages": [
+      39,
+      39
+     ]
+    },
+    {
+     "n": 6,
+     "chunk_id": "800-92#0130",
+     "doc": "800-92",
+     "pages": [
+      57,
+      57
+     ]
+    },
+    {
+     "n": 7,
+     "chunk_id": "800-92#0037",
+     "doc": "800-92",
+     "pages": [
+      23,
+      24
+     ]
+    },
+    {
+     "n": 8,
+     "chunk_id": "800-92#0005",
+     "doc": "800-92",
+     "pages": [
+      9,
+      10
+     ]
+    },
+    {
+     "n": 9,
+     "chunk_id": "800-92#0146",
+     "doc": "800-92",
+     "pages": [
+      71,
+      71
+     ]
+    },
+    {
+     "n": 10,
+     "chunk_id": "800-92#0091",
+     "doc": "800-92",
+     "pages": [
+      43,
+      43
+     ]
+    }
+   ],
+   "gold_covered": [
+    true
+   ],
+   "all_gold_in_context": true,
+   "any_gold_in_context": true,
+   "judge": {
+    "claims": [
+     {
+      "claim": "Log retention is archiving logs on a regular basis as part of standard operational activities",
+      "cited": [
+       1,
+       2
+      ],
+      "supported_by_cited": true,
+      "supported_by_any": true
+     },
+     {
+      "claim": "Log preservation is keeping logs that normally would be discarded because they contain records of activity of particular interest",
+      "cited": [
+       1,
+       2
+      ],
+      "supported_by_cited": true,
+      "supported_by_any": true
+     },
+     {
+      "claim": "Log preservation is typically performed in support of incident handling or investigations",
+      "cited": [
+       1,
+       2
+      ],
+      "supported_by_cited": true,
+      "supported_by_any": true
+     }
+    ],
+    "correctness": "correct",
+    "reason": "The answer accurately captures the distinction between log retention and log preservation as defined in SP 800-92, matching the reference definition.",
+    "raw": "{\"claims\":[{\"claim\":\"Log retention is archiving logs on a regular basis as part of standard operational activities\",\"cited\":[1,2],\"supported_by_cited\":true,\"supported_by_any\":true},{\"claim\":\"Log preservation is keeping logs that normally would be discarded because they contain records of activity of particular interest\",\"cited\":[1,2],\"supported_by_cited\":true,\"supported_by_any\":true},{\"claim\":\"Log preservation is typically performed in support of incident handling or investigations\",\"cited\":[1,2],\"supported_by_cited\":true,\"supported_by_any\":true}],\"correctness\":\"correct\",\"reason\":\"The answer accurately captures the distinction between log retention and log preservation as defined in SP 800-92, matching the reference definition.\"}"
+   }
+  },
+  {
+   "id": "Q26",
+   "type": "definition",
+   "answerable": true,
+   "question": "What is a 'maintenance group' in SP 800-40r4?",
+   "reference": "A set of assets with similar characteristics that generally have the same software maintenance needs for each risk response scenario.",
+   "raw": "ANSWER: A maintenance group is a set of assets with similar characteristics that generally have the same software maintenance needs for each risk response scenario, defined using software inventories, technical and business/mission characteristics, and risk response scenarios [1][3].",
+   "answer": "A maintenance group is a set of assets with similar characteristics that generally have the same software maintenance needs for each risk response scenario, defined using software inventories, technical and business/mission characteristics, and risk response scenarios [1][3].",
+   "abstained": false,
+   "note": "",
+   "withheld": null,
+   "cited": [
+    1,
+    3
+   ],
+   "context": [
+    {
+     "n": 1,
+     "chunk_id": "800-40r4#0032",
+     "doc": "800-40r4",
+     "pages": [
+      19,
+      19
+     ]
+    },
+    {
+     "n": 2,
+     "chunk_id": "800-40r4#0034",
+     "doc": "800-40r4",
+     "pages": [
+      20,
+      21
+     ]
+    },
+    {
+     "n": 3,
+     "chunk_id": "800-40r4#0033",
+     "doc": "800-40r4",
+     "pages": [
+      19,
+      20
+     ]
+    },
+    {
+     "n": 4,
+     "chunk_id": "800-40r4#0040",
+     "doc": "800-40r4",
+     "pages": [
+      23,
+      23
+     ]
+    },
+    {
+     "n": 5,
+     "chunk_id": "800-40r4#0035",
+     "doc": "800-40r4",
+     "pages": [
+      21,
+      21
+     ]
+    },
+    {
+     "n": 6,
+     "chunk_id": "800-40r4#0009",
+     "doc": "800-40r4",
+     "pages": [
+      8,
+      8
+     ]
+    },
+    {
+     "n": 7,
+     "chunk_id": "800-53r5#0411",
+     "doc": "800-53r5",
+     "pages": [
+      189,
+      190
+     ]
+    },
+    {
+     "n": 8,
+     "chunk_id": "800-34r1#0007",
+     "doc": "800-34r1",
+     "pages": [
+      11,
+      12
+     ]
+    },
+    {
+     "n": 9,
+     "chunk_id": "800-34r1#0074",
+     "doc": "800-34r1",
+     "pages": [
+      40,
+      40
+     ]
+    },
+    {
+     "n": 10,
+     "chunk_id": "800-40r4#0046",
+     "doc": "800-40r4",
+     "pages": [
+      25,
+      25
+     ]
+    }
+   ],
+   "gold_covered": [
+    true
+   ],
+   "all_gold_in_context": true,
+   "any_gold_in_context": true,
+   "judge": {
+    "claims": [
+     {
+      "claim": "A maintenance group is a set of assets with similar characteristics that generally have the same software maintenance needs for each risk response scenario",
+      "cited": [
+       1,
+       3
+      ],
+      "supported_by_cited": true,
+      "supported_by_any": true
+     },
+     {
+      "claim": "defined using software inventories, technical and business/mission characteristics, and risk response scenarios",
+      "cited": [
+       1,
+       3
+      ],
+      "supported_by_cited": true,
+      "supported_by_any": true
+     }
+    ],
+    "correctness": "correct",
+    "reason": "The answer accurately captures the definition of a maintenance group from the sources, including the key elements of similar characteristics, same software maintenance needs per risk response scenario, and the factors used to define them.",
+    "raw": "{\"claims\":[{\"claim\":\"A maintenance group is a set of assets with similar characteristics that generally have the same software maintenance needs for each risk response scenario\",\"cited\":[1,3],\"supported_by_cited\":true,\"supported_by_any\":true},{\"claim\":\"defined using software inventories, technical and business/mission characteristics, and risk response scenarios\",\"cited\":[1,3],\"supported_by_cited\":true,\"supported_by_any\":true}],\"correctness\":\"correct\",\"reason\":\"The answer accurately captures the definition of a maintenance group from the sources, including the key elements of similar characteristics, same software maintenance needs per risk response scenario, and the factors used to define them.\"}"
+   }
+  },
+  {
+   "id": "Q27",
+   "type": "list",
+   "answerable": true,
+   "question": "What two modes does the IPsec ESP protocol operate in, according to SP 800-77r1?",
+   "reference": "Transport mode and tunnel mode.",
+   "raw": "ANSWER: The IPsec ESP protocol operates in transport mode and tunnel mode [3][8].",
+   "answer": "The IPsec ESP protocol operates in transport mode and tunnel mode [3][8].",
+   "abstained": false,
+   "note": "",
+   "withheld": null,
+   "cited": [
+    3,
+    8
+   ],
+   "context": [
+    {
+     "n": 1,
+     "chunk_id": "800-77r1#0124",
+     "doc": "800-77r1",
+     "pages": [
+      62,
+      63
+     ]
+    },
+    {
+     "n": 2,
+     "chunk_id": "800-77r1#0117",
+     "doc": "800-77r1",
+     "pages": [
+      60,
+      60
+     ]
+    },
+    {
+     "n": 3,
+     "chunk_id": "800-77r1#0102",
+     "doc": "800-77r1",
+     "pages": [
+      54,
+      54
+     ]
+    },
+    {
+     "n": 4,
+     "chunk_id": "800-77r1#0125",
+     "doc": "800-77r1",
+     "pages": [
+      63,
+      64
+     ]
+    },
+    {
+     "n": 5,
+     "chunk_id": "800-77r1#0132",
+     "doc": "800-77r1",
+     "pages": [
+      67,
+      67
+     ]
+    },
+    {
+     "n": 6,
+     "chunk_id": "800-77r1#0017",
+     "doc": "800-77r1",
+     "pages": [
+      18,
+      20
+     ]
+    },
+    {
+     "n": 7,
+     "chunk_id": "800-77r1#0100",
+     "doc": "800-77r1",
+     "pages": [
+      53,
+      53
+     ]
+    },
+    {
+     "n": 8,
+     "chunk_id": "800-77r1#0123",
+     "doc": "800-77r1",
+     "pages": [
+      62,
+      62
+     ]
+    },
+    {
+     "n": 9,
+     "chunk_id": "800-77r1#0026",
+     "doc": "800-77r1",
+     "pages": [
+      23,
+      23
+     ]
+    },
+    {
+     "n": 10,
+     "chunk_id": "800-77r1#0265",
+     "doc": "800-77r1",
+     "pages": [
+      117,
+      118
+     ]
+    }
+   ],
+   "gold_covered": [
+    true
+   ],
+   "all_gold_in_context": true,
+   "any_gold_in_context": true,
+   "judge": {
+    "claims": [
+     {
+      "claim": "The IPsec ESP protocol operates in transport mode and tunnel mode",
+      "cited": [
+       3,
+       8
+      ],
+      "supported_by_cited": true,
+      "supported_by_any": true
+     }
+    ],
+    "correctness": "correct",
+    "reason": "The answer correctly identifies both ESP modes (transport and tunnel) as stated in the reference and supported by the cited sources.",
+    "raw": "{\n  \"claims\": [\n    {\n      \"claim\": \"The IPsec ESP protocol operates in transport mode and tunnel mode\",\n      \"cited\": [3, 8],\n      \"supported_by_cited\": true,\n      \"supported_by_any\": true\n    }\n  ],\n  \"correctness\": \"correct\",\n  \"reason\": \"The answer correctly identifies both ESP modes (transport and tunnel) as stated in the reference and supported by the cited sources.\"\n}"
+   }
+  },
+  {
+   "id": "Q28",
+   "type": "list",
+   "answerable": true,
+   "question": "What three types of storage encryption solutions does SP 800-111 describe?",
+   "reference": "Full disk encryption, volume and virtual disk encryption, and file/folder encryption.",
+   "raw": "ANSWER: SP 800-111 describes three types of storage encryption solutions: full disk encryption, volume and virtual disk encryption, and file/folder encryption [1][2][3].",
+   "answer": "SP 800-111 describes three types of storage encryption solutions: full disk encryption, volume and virtual disk encryption, and file/folder encryption [1][2][3].",
+   "abstained": false,
+   "note": "",
+   "withheld": null,
+   "cited": [
+    1,
+    2,
+    3
+   ],
+   "context": [
+    {
+     "n": 1,
+     "chunk_id": "800-111#0003",
+     "doc": "800-111",
+     "pages": [
+      6,
+      6
+     ]
+    },
+    {
+     "n": 2,
+     "chunk_id": "800-111#0010",
+     "doc": "800-111",
+     "pages": [
+      9,
+      11
+     ]
+    },
+    {
+     "n": 3,
+     "chunk_id": "800-111#0009",
+     "doc": "800-111",
+     "pages": [
+      9,
+      9
+     ]
+    },
+    {
+     "n": 4,
+     "chunk_id": "800-111#0059",
+     "doc": "800-111",
+     "pages": [
+      26,
+      26
+     ]
+    },
+    {
+     "n": 5,
+     "chunk_id": "800-111#0058",
+     "doc": "800-111",
+     "pages": [
+      26,
+      26
+     ]
+    },
+    {
+     "n": 6,
+     "chunk_id": "800-111#0019",
+     "doc": "800-111",
+     "pages": [
+      13,
+      13
+     ]
+    },
+    {
+     "n": 7,
+     "chunk_id": "800-111#0055",
+     "doc": "800-111",
+     "pages": [
+      25,
+      25
+     ]
+    },
+    {
+     "n": 8,
+     "chunk_id": "800-111#0004",
+     "doc": "800-111",
+     "pages": [
+      6,
+      6
+     ]
+    },
+    {
+     "n": 9,
+     "chunk_id": "800-111#0000",
+     "doc": "800-111",
+     "pages": [
+      1,
+      3
+     ]
+    },
+    {
+     "n": 10,
+     "chunk_id": "800-111#0078",
+     "doc": "800-111",
+     "pages": [
+      32,
+      32
+     ]
+    }
+   ],
+   "gold_covered": [
+    true
+   ],
+   "all_gold_in_context": true,
+   "any_gold_in_context": true,
+   "judge": {
+    "claims": [
+     {
+      "claim": "SP 800-111 describes three types of storage encryption solutions: full disk encryption, volume and virtual disk encryption, and file/folder encryption",
+      "cited": [
+       1,
+       2,
+       3
+      ],
+      "supported_by_cited": true,
+      "supported_by_any": true
+     }
+    ],
+    "correctness": "correct",
+    "reason": "The answer correctly identifies all three encryption types described in SP 800-111 as stated in the reference.",
+    "raw": "{\"claims\":[{\"claim\":\"SP 800-111 describes three types of storage encryption solutions: full disk encryption, volume and virtual disk encryption, and file/folder encryption\",\"cited\":[1,2,3],\"supported_by_cited\":true,\"supported_by_any\":true}],\"correctness\":\"correct\",\"reason\":\"The answer correctly identifies all three encryption types described in SP 800-111 as stated in the reference.\"}"
+   }
+  },
+  {
+   "id": "Q29",
+   "type": "list",
+   "answerable": true,
+   "question": "Which cloud service models does SP 800-146 describe?",
+   "reference": "Software as a Service (SaaS), Platform as a Service (PaaS), and Infrastructure as a Service (IaaS).",
+   "raw": "ANSWER: SP 800-146 describes three cloud service models: Software as a Service (SaaS), Platform as a Service (PaaS), and Infrastructure as a Service (IaaS) [4][5][9].",
+   "answer": "SP 800-146 describes three cloud service models: Software as a Service (SaaS), Platform as a Service (PaaS), and Infrastructure as a Service (IaaS) [4][5][9].",
+   "abstained": false,
+   "note": "",
+   "withheld": null,
+   "cited": [
+    4,
+    5,
+    9
+   ],
+   "context": [
+    {
+     "n": 1,
+     "chunk_id": "800-146#0002",
+     "doc": "800-146",
+     "pages": [
+      4,
+      9
+     ]
+    },
+    {
+     "n": 2,
+     "chunk_id": "800-146#0009",
+     "doc": "800-146",
+     "pages": [
+      11,
+      13
+     ]
+    },
+    {
+     "n": 3,
+     "chunk_id": "800-146#0025",
+     "doc": "800-146",
+     "pages": [
+      17,
+      18
+     ]
+    },
+    {
+     "n": 4,
+     "chunk_id": "800-146#0003",
+     "doc": "800-146",
+     "pages": [
+      9,
+      9
+     ]
+    },
+    {
+     "n": 5,
+     "chunk_id": "800-146#0010",
+     "doc": "800-146",
+     "pages": [
+      13,
+      13
+     ]
+    },
+    {
+     "n": 6,
+     "chunk_id": "800-146#0014",
+     "doc": "800-146",
+     "pages": [
+      14,
+      14
+     ]
+    },
+    {
+     "n": 7,
+     "chunk_id": "800-146#0008",
+     "doc": "800-146",
+     "pages": [
+      11,
+      11
+     ]
+    },
+    {
+     "n": 8,
+     "chunk_id": "800-146#0000",
+     "doc": "800-146",
+     "pages": [
+      1,
+      3
+     ]
+    },
+    {
+     "n": 9,
+     "chunk_id": "800-146#0062",
+     "doc": "800-146",
+     "pages": [
+      34,
+      34
+     ]
+    },
+    {
+     "n": 10,
+     "chunk_id": "800-146#0101",
+     "doc": "800-146",
+     "pages": [
+      51,
+      51
+     ]
+    }
+   ],
+   "gold_covered": [
+    true,
+    true,
+    true
+   ],
+   "all_gold_in_context": true,
+   "any_gold_in_context": true,
+   "judge": {
+    "claims": [
+     {
+      "claim": "SP 800-146 describes three cloud service models: Software as a Service (SaaS), Platform as a Service (PaaS), and Infrastructure as a Service (IaaS)",
+      "cited": [
+       4,
+       5,
+       9
+      ],
+      "supported_by_cited": true,
+      "supported_by_any": true
+     }
+    ],
+    "correctness": "correct",
+    "reason": "The answer correctly identifies all three service models described in SP 800-146, matching the reference exactly.",
+    "raw": "{\"claims\":[{\"claim\":\"SP 800-146 describes three cloud service models: Software as a Service (SaaS), Platform as a Service (PaaS), and Infrastructure as a Service (IaaS)\",\"cited\":[4,5,9],\"supported_by_cited\":true,\"supported_by_any\":true}],\"correctness\":\"correct\",\"reason\":\"The answer correctly identifies all three service models described in SP 800-146, matching the reference exactly.\"}"
+   }
+  },
+  {
+   "id": "Q30",
+   "type": "multi-doc",
+   "answerable": true,
+   "question": "How does the incident response life cycle model in SP 800-61r3 differ from the one in SP 800-61r2?",
+   "reference": "SP 800-61r2 uses four phase groups (preparation; detection and analysis; containment, eradication and recovery; post-incident activity). SP 800-61r3 proposes a new life cycle model based on the six CSF 2.0 Functions.",
+   "raw": "ANSWER: The SP 800-61r3 model is based on CSF 2.0 Functions (Detect, Respond, Recover at the top level, with Govern, Identify, and Protect as broader preparation activities at the bottom), while SP 800-61r2 depicts a circular life cycle with phases including Preparation, Detection & Analysis, Containment, Eradication & Recovery, and Post-Incident Activity; r3 emphasizes continuous improvement and integration across organizational operations, whereas r2 treated incident response as a separate set of activities performed by a separate team [1][2][3][4].",
+   "answer": "The SP 800-61r3 model is based on CSF 2.0 Functions (Detect, Respond, Recover at the top level, with Govern, Identify, and Protect as broader preparation activities at the bottom), while SP 800-61r2 depicts a circular life cycle with phases including Preparation, Detection & Analysis, Containment, Eradication & Recovery, and Post-Incident Activity; r3 emphasizes continuous improvement and integration across organizational operations, whereas r2 treated incident response as a separate set of activities performed by a separate team [1][2][3][4].",
+   "abstained": false,
+   "note": "",
+   "withheld": null,
+   "cited": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "context": [
+    {
+     "n": 1,
+     "chunk_id": "800-61r3#0013",
+     "doc": "800-61r3",
+     "pages": [
+      11,
+      12
+     ]
+    },
+    {
+     "n": 2,
+     "chunk_id": "800-61r3#0014",
+     "doc": "800-61r3",
+     "pages": [
+      12,
+      12
+     ]
+    },
+    {
+     "n": 3,
+     "chunk_id": "800-61r3#0016",
+     "doc": "800-61r3",
+     "pages": [
+      13,
+      14
+     ]
+    },
+    {
+     "n": 4,
+     "chunk_id": "800-61r3#0017",
+     "doc": "800-61r3",
+     "pages": [
+      14,
+      14
+     ]
+    },
+    {
+     "n": 5,
+     "chunk_id": "800-61r3#0015",
+     "doc": "800-61r3",
+     "pages": [
+      12,
+      13
+     ]
+    },
+    {
+     "n": 6,
+     "chunk_id": "800-61r2#0056",
+     "doc": "800-61r2",
+     "pages": [
+      31,
+      32
+     ]
+    },
+    {
+     "n": 7,
+     "chunk_id": "800-61r3#0008",
+     "doc": "800-61r3",
+     "pages": [
+      9,
+      9
+     ]
+    },
+    {
+     "n": 8,
+     "chunk_id": "800-61r3#0012",
+     "doc": "800-61r3",
+     "pages": [
+      11,
+      11
+     ]
+    },
+    {
+     "n": 9,
+     "chunk_id": "800-61r3#0009",
+     "doc": "800-61r3",
+     "pages": [
+      9,
+      10
+     ]
+    },
+    {
+     "n": 10,
+     "chunk_id": "800-61r2#0100",
+     "doc": "800-61r2",
+     "pages": [
+      48,
+      48
+     ]
+    }
+   ],
+   "gold_covered": [
+    false,
+    true
+   ],
+   "all_gold_in_context": false,
+   "any_gold_in_context": true,
+   "judge": {
+    "claims": [
+     {
+      "claim": "The SP 800-61r3 model is based on CSF 2.0 Functions (Detect, Respond, Recover at the top level, with Govern, Identify, and Protect as broader preparation activities at the bottom)",
+      "cited": [
+       1,
+       2,
+       3,
+       4
+      ],
+      "supported_by_cited": true,
+      "supported_by_any": true
+     },
+     {
+      "claim": "SP 800-61r2 depicts a circular life cycle with phases including Preparation, Detection & Analysis, Containment, Eradication & Recovery, and Post-Incident Activity",
+      "cited": [
+       1,
+       2,
+       3,
+       4
+      ],
+      "supported_by_cited": true,
+      "supported_by_any": true
+     },
+     {
+      "claim": "r3 emphasizes continuous improvement and integration across organizational operations",
+      "cited": [
+       1,
+       2,
+       3,
+       4
+      ],
+      "supported_by_cited": true,
+      "supported_by_any": true
+     },
+     {
+      "claim": "r2 treated incident response as a separate set of activities performed by a separate team",
+      "cited": [
+       1,
+       2,
+       3,
+       4
+      ],
+      "supported_by_cited": true,
+      "supported_by_any": true
+     }
+    ],
+    "correctness": "correct",
+    "reason": "The answer accurately captures the key differences between the two models as described in the sources, including the CSF 2.0 basis of r3, the circular phase model of r2, and the shift toward continuous improvement and integration.",
+    "raw": "{\n  \"claims\": [\n    {\n      \"claim\": \"The SP 800-61r3 model is based on CSF 2.0 Functions (Detect, Respond, Recover at the top level, with Govern, Identify, and Protect as broader preparation activities at the bottom)\",\n      \"cited\": [1, 2, 3, 4],\n      \"supported_by_cited\": true,\n      \"supported_by_any\": true\n    },\n    {\n      \"claim\": \"SP 800-61r2 depicts a circular life cycle with phases including Preparation, Detection & Analysis, Containment, Eradication & Recovery, and Post-Incident Activity\",\n      \"cited\": [1, 2, 3, 4],\n      \"supported_by_cited\": true,\n      \"supported_by_any\": true\n    },\n    {\n      \"claim\": \"r3 emphasizes continuous improvement and integration across organizational operations\",\n      \"cited\": [1, 2, 3, 4],\n      \"supported_by_cited\": true,\n      \"supported_by_any\": true\n    },\n    {\n      \"claim\": \"r2 treated incident response as a separate set of activities performed by a separate team\",\n      \"cited\": [1, 2, 3, 4],\n      \"supported_by_cited\": true,\n      \"supported_by_any\": true\n    }\n  ],\n  \"correctness\": \"correct\",\n  \"reason\": \"The answer accurately captures the key differences between the two models as described in the sources, including the CSF 2.0 basis of r3, the circular phase model of r2, and the shift toward continuous improvement and integration.\"\n}"
+   }
+  },
+  {
+   "id": "Q31",
+   "type": "multi-doc",
+   "answerable": true,
+   "question": "Which SP 800-53 control requires media sanitization before disposal, and which sanitization categories does SP 800-88r1 define?",
+   "reference": "Control MP-6 (Media Sanitization); SP 800-88r1 defines Clear, Purge, and Destroy.",
+   "raw": "ANSWER: FIPS 200 requires organizations to have a media sanitization program before disposal [4]. SP 800-88r1 defines three sanitization categories: Clear, Purge, and Destroy [10].",
+   "answer": "FIPS 200 requires organizations to have a media sanitization program before disposal [4]. SP 800-88r1 defines three sanitization categories: Clear, Purge, and Destroy [10].",
+   "abstained": false,
+   "note": "",
+   "withheld": null,
+   "cited": [
+    4,
+    10
+   ],
+   "context": [
+    {
+     "n": 1,
+     "chunk_id": "800-88r1#0007",
+     "doc": "800-88r1",
+     "pages": [
+      10,
+      10
+     ]
+    },
+    {
+     "n": 2,
+     "chunk_id": "800-88r1#0008",
+     "doc": "800-88r1",
+     "pages": [
+      10,
+      10
+     ]
+    },
+    {
+     "n": 3,
+     "chunk_id": "800-88r1#0009",
+     "doc": "800-88r1",
+     "pages": [
+      10,
+      11
+     ]
+    },
+    {
+     "n": 4,
+     "chunk_id": "800-88r1#0011",
+     "doc": "800-88r1",
+     "pages": [
+      11,
+      12
+     ]
+    },
+    {
+     "n": 5,
+     "chunk_id": "800-88r1#0010",
+     "doc": "800-88r1",
+     "pages": [
+      11,
+      11
+     ]
+    },
+    {
+     "n": 6,
+     "chunk_id": "800-88r1#0041",
+     "doc": "800-88r1",
+     "pages": [
+      27,
+      27
+     ]
+    },
+    {
+     "n": 7,
+     "chunk_id": "800-88r1#0004",
+     "doc": "800-88r1",
+     "pages": [
+      5,
+      5
+     ]
+    },
+    {
+     "n": 8,
+     "chunk_id": "800-88r1#0043",
+     "doc": "800-88r1",
+     "pages": [
+      28,
+      28
+     ]
+    },
+    {
+     "n": 9,
+     "chunk_id": "800-88r1#0044",
+     "doc": "800-88r1",
+     "pages": [
+      28,
+      29
+     ]
+    },
+    {
+     "n": 10,
+     "chunk_id": "800-88r1#0024",
+     "doc": "800-88r1",
+     "pages": [
+      18,
+      18
+     ]
+    }
+   ],
+   "gold_covered": [
+    false,
+    true
+   ],
+   "all_gold_in_context": false,
+   "any_gold_in_context": true,
+   "judge": {
+    "claims": [
+     {
+      "claim": "FIPS 200 requires organizations to have a media sanitization program before disposal",
+      "cited": [
+       4
+      ],
+      "supported_by_cited": false,
+      "supported_by_any": false
+     },
+     {
+      "claim": "SP 800-88r1 defines three sanitization categories: Clear, Purge, and Destroy",
+      "cited": [
+       10
+      ],
+      "supported_by_cited": true,
+      "supported_by_any": true
+     }
+    ],
+    "correctness": "incorrect",
+    "reason": "The answer incorrectly cites FIPS 200 instead of SP 800-53 control MP-6 for the media sanitization requirement before disposal.",
+    "raw": "{\"claims\":[{\"claim\":\"FIPS 200 requires organizations to have a media sanitization program before disposal\",\"cited\":[4],\"supported_by_cited\":false,\"supported_by_any\":false},{\"claim\":\"SP 800-88r1 defines three sanitization categories: Clear, Purge, and Destroy\",\"cited\":[10],\"supported_by_cited\":true,\"supported_by_any\":true}],\"correctness\":\"incorrect\",\"reason\":\"The answer incorrectly cites FIPS 200 instead of SP 800-53 control MP-6 for the media sanitization requirement before disposal.\"}"
+   }
+  },
+  {
+   "id": "Q32",
+   "type": "multi-doc",
+   "answerable": true,
+   "question": "What phases must the incident handling capability in control IR-4 cover, and how do they compare with the phases of the incident response process in SP 800-61r2?",
+   "reference": "IR-4 requires preparation, detection and analysis, containment, eradication, and recovery. SP 800-61r2 has the same activities plus post-incident activity, grouping containment, eradication and recovery as one phase.",
+   "raw": "ANSWER: The IR-4 control requires the incident handling capability to include preparation, detection and analysis, containment, eradication, and recovery [4], which aligns with the five phases of the incident response process in SP 800-61r2: preparation, detection and analysis, containment, eradication, and recovery [9].",
+   "answer": "The IR-4 control requires the incident handling capability to include preparation, detection and analysis, containment, eradication, and recovery [4], which aligns with the five phases of the incident response process in SP 800-61r2: preparation, detection and analysis, containment, eradication, and recovery [9].",
+   "abstained": false,
+   "note": "",
+   "withheld": null,
+   "cited": [
+    4,
+    9
+   ],
+   "context": [
+    {
+     "n": 1,
+     "chunk_id": "800-61r2#0015",
+     "doc": "800-61r2",
+     "pages": [
+      14,
+      16
+     ]
+    },
+    {
+     "n": 2,
+     "chunk_id": "800-53B#0075",
+     "doc": "800-53B",
+     "pages": [
+      44,
+      46
+     ]
+    },
+    {
+     "n": 3,
+     "chunk_id": "800-61r2#0008",
+     "doc": "800-61r2",
+     "pages": [
+      11,
+      11
+     ]
+    },
+    {
+     "n": 4,
+     "chunk_id": "800-53r5#0388",
+     "doc": "800-53r5",
+     "pages": [
+      178,
+      179
+     ]
+    },
+    {
+     "n": 5,
+     "chunk_id": "800-53r5#0399",
+     "doc": "800-53r5",
+     "pages": [
+      183,
+      184
+     ]
+    },
+    {
+     "n": 6,
+     "chunk_id": "800-61r2#0019",
+     "doc": "800-61r2",
+     "pages": [
+      16,
+      17
+     ]
+    },
+    {
+     "n": 7,
+     "chunk_id": "800-61r2#0052",
+     "doc": "800-61r2",
+     "pages": [
+      29,
+      29
+     ]
+    },
+    {
+     "n": 8,
+     "chunk_id": "800-61r2#0007",
+     "doc": "800-61r2",
+     "pages": [
+      7,
+      11
+     ]
+    },
+    {
+     "n": 9,
+     "chunk_id": "800-61r2#0055",
+     "doc": "800-61r2",
+     "pages": [
+      31,
+      31
+     ]
+    },
+    {
+     "n": 10,
+     "chunk_id": "800-53Ar5#0425",
+     "doc": "800-53Ar5",
+     "pages": [
+      296,
+      296
+     ]
+    }
+   ],
+   "gold_covered": [
+    true,
+    true
+   ],
+   "all_gold_in_context": true,
+   "any_gold_in_context": true,
+   "judge": {
+    "claims": [
+     {
+      "claim": "The IR-4 control requires the incident handling capability to include preparation, detection and analysis, containment, eradication, and recovery",
+      "cited": [
+       4
+      ],
+      "supported_by_cited": true,
+      "supported_by_any": true
+     },
+     {
+      "claim": "The five phases of the incident response process in SP 800-61r2 are preparation, detection and analysis, containment, eradication, and recovery",
+      "cited": [
+       9
+      ],
+      "supported_by_cited": true,
+      "supported_by_any": true
+     },
+     {
+      "claim": "The IR-4 phases align with the five phases of the incident response process in SP 800-61r2",
+      "cited": [
+       4,
+       9
+      ],
+      "supported_by_cited": true,
+      "supported_by_any": true
+     }
+    ],
+    "correctness": "partial",
+    "reason": "The answer correctly identifies the IR-4 phases and SP 800-61r2 phases but omits the post-incident activity phase from SP 800-61r2 and the grouping difference noted in the reference.",
+    "raw": "{\"claims\":[{\"claim\":\"The IR-4 control requires the incident handling capability to include preparation, detection and analysis, containment, eradication, and recovery\",\"cited\":[4],\"supported_by_cited\":true,\"supported_by_any\":true},{\"claim\":\"The five phases of the incident response process in SP 800-61r2 are preparation, detection and analysis, containment, eradication, and recovery\",\"cited\":[9],\"supported_by_cited\":true,\"supported_by_any\":true},{\"claim\":\"The IR-4 phases align with the five phases of the incident response process in SP 800-61r2\",\"cited\":[4,9],\"supported_by_cited\":true,\"supported_by_any\":true}],\"correctness\":\"partial\",\"reason\":\"The answer correctly identifies the IR-4 phases and SP 800-61r2 phases but omits the post-incident activity phase from SP 800-61r2 and the grouping difference noted in the reference.\"}"
+   }
+  },
+  {
+   "id": "Q33",
+   "type": "multi-doc",
+   "answerable": true,
+   "question": "How many requirement families does SP 800-171 Rev. 3 define compared with the number of control families in SP 800-53 Rev. 5?",
+   "reference": "SP 800-171r3 has 17 families; SP 800-53r5 has 20 families.",
+   "raw": "ANSWER: SP 800-171 Rev. 3 defines 17 requirement families, while SP 800-53 Rev. 5 defines 20 control families [1][9].",
+   "answer": "SP 800-171 Rev. 3 defines 17 requirement families, while SP 800-53 Rev. 5 defines 20 control families [1][9].",
+   "abstained": false,
+   "note": "",
+   "withheld": null,
+   "cited": [
+    1,
+    9
+   ],
+   "context": [
+    {
+     "n": 1,
+     "chunk_id": "800-171r3#0015",
+     "doc": "800-171r3",
+     "pages": [
+      13,
+      13
+     ]
+    },
+    {
+     "n": 2,
+     "chunk_id": "800-146#0159",
+     "doc": "800-146",
+     "pages": [
+      70,
+      71
+     ]
+    },
+    {
+     "n": 3,
+     "chunk_id": "800-172#0028",
+     "doc": "800-172",
+     "pages": [
+      19,
+      19
+     ]
+    },
+    {
+     "n": 4,
+     "chunk_id": "800-161r1#0323",
+     "doc": "800-161r1",
+     "pages": [
+      165,
+      165
+     ]
+    },
+    {
+     "n": 5,
+     "chunk_id": "800-100#0237",
+     "doc": "800-100",
+     "pages": [
+      120,
+      122
+     ]
+    },
+    {
+     "n": 6,
+     "chunk_id": "800-53Ar5#0053",
+     "doc": "800-53Ar5",
+     "pages": [
+      25,
+      26
+     ]
+    },
+    {
+     "n": 7,
+     "chunk_id": "800-171r3#0020",
+     "doc": "800-171r3",
+     "pages": [
+      15,
+      15
+     ]
+    },
+    {
+     "n": 8,
+     "chunk_id": "800-161r1#0141",
+     "doc": "800-161r1",
+     "pages": [
+      76,
+      76
+     ]
+    },
+    {
+     "n": 9,
+     "chunk_id": "800-53r5#0055",
+     "doc": "800-53r5",
+     "pages": [
+      35,
+      35
+     ]
+    },
+    {
+     "n": 10,
+     "chunk_id": "800-161r1#0601",
+     "doc": "800-161r1",
+     "pages": [
+      325,
+      326
+     ]
+    }
+   ],
+   "gold_covered": [
+    true,
+    true
+   ],
+   "all_gold_in_context": true,
+   "any_gold_in_context": true,
+   "judge": {
+    "claims": [
+     {
+      "claim": "SP 800-171 Rev. 3 defines 17 requirement families",
+      "cited": [
+       1
+      ],
+      "supported_by_cited": true,
+      "supported_by_any": true
+     },
+     {
+      "claim": "SP 800-53 Rev. 5 defines 20 control families",
+      "cited": [
+       9
+      ],
+      "supported_by_cited": true,
+      "supported_by_any": true
+     }
+    ],
+    "correctness": "correct",
+    "reason": "Both claims match the reference and are directly supported by the cited sources.",
+    "raw": "{\"claims\":[{\"claim\":\"SP 800-171 Rev. 3 defines 17 requirement families\",\"cited\":[1],\"supported_by_cited\":true,\"supported_by_any\":true},{\"claim\":\"SP 800-53 Rev. 5 defines 20 control families\",\"cited\":[9],\"supported_by_cited\":true,\"supported_by_any\":true}],\"correctness\":\"correct\",\"reason\":\"Both claims match the reference and are directly supported by the cited sources.\"}"
+   }
+  },
+  {
+   "id": "Q34",
+   "type": "multi-doc",
+   "answerable": true,
+   "question": "Which framework's Functions does SP 800-61r3 map incident response onto, and what are all of that framework's Functions?",
+   "reference": "The NIST Cybersecurity Framework 2.0; its Functions are Govern, Identify, Protect, Detect, Respond, and Recover.",
+   "raw": "ANSWER: SP 800-61r3 maps incident response onto the NIST Cybersecurity Framework (CSF) 2.0 Functions: Govern, Identify, Protect, Detect, Respond, and Recover [1][2][3][5].",
+   "answer": "SP 800-61r3 maps incident response onto the NIST Cybersecurity Framework (CSF) 2.0 Functions: Govern, Identify, Protect, Detect, Respond, and Recover [1][2][3][5].",
+   "abstained": false,
+   "note": "",
+   "withheld": null,
+   "cited": [
+    1,
+    2,
+    3,
+    5
+   ],
+   "context": [
+    {
+     "n": 1,
+     "chunk_id": "800-61r3#0008",
+     "doc": "800-61r3",
+     "pages": [
+      9,
+      9
+     ]
+    },
+    {
+     "n": 2,
+     "chunk_id": "800-61r3#0017",
+     "doc": "800-61r3",
+     "pages": [
+      14,
+      14
+     ]
+    },
+    {
+     "n": 3,
+     "chunk_id": "800-61r3#0016",
+     "doc": "800-61r3",
+     "pages": [
+      13,
+      14
+     ]
+    },
+    {
+     "n": 4,
+     "chunk_id": "800-61r3#0012",
+     "doc": "800-61r3",
+     "pages": [
+      11,
+      11
+     ]
+    },
+    {
+     "n": 5,
+     "chunk_id": "800-61r3#0015",
+     "doc": "800-61r3",
+     "pages": [
+      12,
+      13
+     ]
+    },
+    {
+     "n": 6,
+     "chunk_id": "800-61r3#0004",
+     "doc": "800-61r3",
+     "pages": [
+      4,
+      5
+     ]
+    },
+    {
+     "n": 7,
+     "chunk_id": "800-61r3#0005",
+     "doc": "800-61r3",
+     "pages": [
+      5,
+      6
+     ]
+    },
+    {
+     "n": 8,
+     "chunk_id": "800-61r3#0026",
+     "doc": "800-61r3",
+     "pages": [
+      18,
+      18
+     ]
+    },
+    {
+     "n": 9,
+     "chunk_id": "800-61r3#0013",
+     "doc": "800-61r3",
+     "pages": [
+      11,
+      12
+     ]
+    },
+    {
+     "n": 10,
+     "chunk_id": "800-61r3#0061",
+     "doc": "800-61r3",
+     "pages": [
+      37,
+      38
+     ]
+    }
+   ],
+   "gold_covered": [
+    false,
+    false
+   ],
+   "all_gold_in_context": false,
+   "any_gold_in_context": false,
+   "judge": {
+    "claims": [
+     {
+      "claim": "SP 800-61r3 maps incident response onto the NIST Cybersecurity Framework (CSF) 2.0 Functions",
+      "cited": [
+       1,
+       2,
+       3,
+       5
+      ],
+      "supported_by_cited": true,
+      "supported_by_any": true
+     },
+     {
+      "claim": "The CSF 2.0 Functions are Govern, Identify, Protect, Detect, Respond, and Recover",
+      "cited": [
+       1,
+       2,
+       3,
+       5
+      ],
+      "supported_by_cited": true,
+      "supported_by_any": true
+     }
+    ],
+    "correctness": "correct",
+    "reason": "The answer correctly identifies the framework and lists all six CSF 2.0 Functions as stated in the sources.",
+    "raw": "{\"claims\":[{\"claim\":\"SP 800-61r3 maps incident response onto the NIST Cybersecurity Framework (CSF) 2.0 Functions\",\"cited\":[1,2,3,5],\"supported_by_cited\":true,\"supported_by_any\":true},{\"claim\":\"The CSF 2.0 Functions are Govern, Identify, Protect, Detect, Respond, and Recover\",\"cited\":[1,2,3,5],\"supported_by_cited\":true,\"supported_by_any\":true}],\"correctness\":\"correct\",\"reason\":\"The answer correctly identifies the framework and lists all six CSF 2.0 Functions as stated in the sources.\"}"
+   }
+  },
+  {
+   "id": "Q35",
+   "type": "multi-doc",
+   "answerable": true,
+   "question": "SP 800-34r1 and SP 800-37r2 both describe seven-step processes. What is the first step of each?",
+   "reference": "SP 800-34r1: develop the contingency planning policy. SP 800-37r2: Prepare to execute the RMF.",
+   "raw": "ANSWER: SP 800-34r1's first step is to develop the contingency planning policy statement [6]; SP 800-37r2's first step is to prepare, which includes initiating the risk management process [2][3].",
+   "answer": "SP 800-34r1's first step is to develop the contingency planning policy statement [6]; SP 800-37r2's first step is to prepare, which includes initiating the risk management process [2][3].",
+   "abstained": false,
+   "note": "",
+   "withheld": null,
+   "cited": [
+    2,
+    3,
+    6
+   ],
+   "context": [
+    {
+     "n": 1,
+     "chunk_id": "800-34r1#0048",
+     "doc": "800-34r1",
+     "pages": [
+      29,
+      29
+     ]
+    },
+    {
+     "n": 2,
+     "chunk_id": "800-37r2#0053",
+     "doc": "800-37r2",
+     "pages": [
+      31,
+      32
+     ]
+    },
+    {
+     "n": 3,
+     "chunk_id": "800-37r2#0045",
+     "doc": "800-37r2",
+     "pages": [
+      28,
+      29
+     ]
+    },
+    {
+     "n": 4,
+     "chunk_id": "800-37r2#0141",
+     "doc": "800-37r2",
+     "pages": [
+      64,
+      65
+     ]
+    },
+    {
+     "n": 5,
+     "chunk_id": "800-34r1#0007",
+     "doc": "800-34r1",
+     "pages": [
+      11,
+      12
+     ]
+    },
+    {
+     "n": 6,
+     "chunk_id": "800-34r1#0010",
+     "doc": "800-34r1",
+     "pages": [
+      13,
+      13
+     ]
+    },
+    {
+     "n": 7,
+     "chunk_id": "800-34r1#0041",
+     "doc": "800-34r1",
+     "pages": [
+      27,
+      27
+     ]
+    },
+    {
+     "n": 8,
+     "chunk_id": "800-37r2#0140",
+     "doc": "800-37r2",
+     "pages": [
+      64,
+      64
+     ]
+    },
+    {
+     "n": 9,
+     "chunk_id": "800-100#0176",
+     "doc": "800-100",
+     "pages": [
+      88,
+      88
+     ]
+    },
+    {
+     "n": 10,
+     "chunk_id": "800-100#0174",
+     "doc": "800-100",
+     "pages": [
+      87,
+      87
+     ]
+    }
+   ],
+   "gold_covered": [
+    true,
+    false
+   ],
+   "all_gold_in_context": false,
+   "any_gold_in_context": true,
+   "judge": {
+    "claims": [
+     {
+      "claim": "SP 800-34r1's first step is to develop the contingency planning policy statement",
+      "cited": [
+       6
+      ],
+      "supported_by_cited": true,
+      "supported_by_any": true
+     },
+     {
+      "claim": "SP 800-37r2's first step is to prepare, which includes initiating the risk management process",
+      "cited": [
+       2,
+       3
+      ],
+      "supported_by_cited": false,
+      "supported_by_any": false
+     }
+    ],
+    "correctness": "partial",
+    "reason": "The first claim is correct and supported; the second claim is not supported by the cited sources and the reference indicates the first step is 'Prepare to execute the RMF' without the additional detail about initiating the risk management process.",
+    "raw": "{\"claims\":[{\"claim\":\"SP 800-34r1's first step is to develop the contingency planning policy statement\",\"cited\":[6],\"supported_by_cited\":true,\"supported_by_any\":true},{\"claim\":\"SP 800-37r2's first step is to prepare, which includes initiating the risk management process\",\"cited\":[2,3],\"supported_by_cited\":false,\"supported_by_any\":false}],\"correctness\":\"partial\",\"reason\":\"The first claim is correct and supported; the second claim is not supported by the cited sources and the reference indicates the first step is 'Prepare to execute the RMF' without the additional detail about initiating the risk management process.\"}"
+   }
+  },
+  {
+   "id": "Q36",
+   "type": "unanswerable-nearmiss",
+   "answerable": false,
+   "question": "What is the maximum administrative fine under the GDPR for a serious data breach?",
+   "reference": null,
+   "raw": "ABSTAIN: The sources do not contain information about GDPR administrative fines.",
+   "answer": "The sources do not contain information about GDPR administrative fines.",
+   "abstained": true,
+   "note": "",
+   "withheld": null,
+   "cited": [],
+   "context": [
+    {
+     "n": 1,
+     "chunk_id": "800-63-4#0072",
+     "doc": "800-63-4",
+     "pages": [
+      47,
+      48
+     ]
+    },
+    {
+     "n": 2,
+     "chunk_id": "800-63-3#0055",
+     "doc": "800-63-3",
+     "pages": [
+      34,
+      34
+     ]
+    },
+    {
+     "n": 3,
+     "chunk_id": "800-63-3#0051",
+     "doc": "800-63-3",
+     "pages": [
+      33,
+      33
+     ]
+    },
+    {
+     "n": 4,
+     "chunk_id": "800-82r3#0116",
+     "doc": "800-82r3",
+     "pages": [
+      76,
+      77
+     ]
+    },
+    {
+     "n": 5,
+     "chunk_id": "800-184#0068",
+     "doc": "800-184",
+     "pages": [
+      33,
+      34
+     ]
+    },
+    {
+     "n": 6,
+     "chunk_id": "800-63-3#0058",
+     "doc": "800-63-3",
+     "pages": [
+      35,
+      36
+     ]
+    },
+    {
+     "n": 7,
+     "chunk_id": "800-63-4#0069",
+     "doc": "800-63-4",
+     "pages": [
+      45,
+      45
+     ]
+    },
+    {
+     "n": 8,
+     "chunk_id": "800-82r3#0115",
+     "doc": "800-82r3",
+     "pages": [
+      76,
+      76
+     ]
+    },
+    {
+     "n": 9,
+     "chunk_id": "800-122#0033",
+     "doc": "800-122",
+     "pages": [
+      18,
+      18
+     ]
+    },
+    {
+     "n": 10,
+     "chunk_id": "800-144#0113",
+     "doc": "800-144",
+     "pages": [
+      48,
+      48
+     ]
+    }
+   ],
+   "gold_covered": [],
+   "all_gold_in_context": false,
+   "any_gold_in_context": false,
+   "judge": null
+  },
+  {
+   "id": "Q37",
+   "type": "unanswerable-nearmiss",
+   "answerable": false,
+   "question": "How many months of audit log retention does PCI DSS require?",
+   "reference": null,
+   "raw": "ABSTAIN: The sources do not specify the number of months of audit log retention required by PCI DSS.",
+   "answer": "The sources do not specify the number of months of audit log retention required by PCI DSS.",
+   "abstained": true,
+   "note": "",
+   "withheld": null,
+   "cited": [],
+   "context": [
+    {
+     "n": 1,
+     "chunk_id": "800-92#0030",
+     "doc": "800-92",
+     "pages": [
+      21,
+      22
+     ]
+    },
+    {
+     "n": 2,
+     "chunk_id": "800-92#0031",
+     "doc": "800-92",
+     "pages": [
+      22,
+      22
+     ]
+    },
+    {
+     "n": 3,
+     "chunk_id": "800-92#0130",
+     "doc": "800-92",
+     "pages": [
+      57,
+      57
+     ]
+    },
+    {
+     "n": 4,
+     "chunk_id": "800-61r2#0078",
+     "doc": "800-61r2",
+     "pages": [
+      39,
+      39
+     ]
+    },
+    {
+     "n": 5,
+     "chunk_id": "800-92#0003",
+     "doc": "800-92",
+     "pages": [
+      9,
+      9
+     ]
+    },
+    {
+     "n": 6,
+     "chunk_id": "800-53Ar5#0256",
+     "doc": "800-53Ar5",
+     "pages": [
+      160,
+      161
+     ]
+    },
+    {
+     "n": 7,
+     "chunk_id": "800-53r5#0222",
+     "doc": "800-53r5",
+     "pages": [
+      104,
+      105
+     ]
+    },
+    {
+     "n": 8,
+     "chunk_id": "800-53r5#0199",
+     "doc": "800-53r5",
+     "pages": [
+      95,
+      95
+     ]
+    },
+    {
+     "n": 9,
+     "chunk_id": "800-61r2#0108",
+     "doc": "800-61r2",
+     "pages": [
+      51,
+      51
+     ]
+    },
+    {
+     "n": 10,
+     "chunk_id": "800-53Ar5#0233",
+     "doc": "800-53Ar5",
+     "pages": [
+      143,
+      144
+     ]
+    }
+   ],
+   "gold_covered": [],
+   "all_gold_in_context": false,
+   "any_gold_in_context": false,
+   "judge": null
+  },
+  {
+   "id": "Q38",
+   "type": "unanswerable-nearmiss",
+   "answerable": false,
+   "question": "How many controls are listed in Annex A of ISO/IEC 27001?",
+   "reference": null,
+   "raw": "ABSTAIN: The sources do not state the number of controls in Annex A of ISO/IEC 27001.",
+   "answer": "The sources do not state the number of controls in Annex A of ISO/IEC 27001.",
+   "abstained": true,
+   "note": "",
+   "withheld": null,
+   "cited": [],
+   "context": [
+    {
+     "n": 1,
+     "chunk_id": "800-82r3#0354",
+     "doc": "800-82r3",
+     "pages": [
+      208,
+      208
+     ]
+    },
+    {
+     "n": 2,
+     "chunk_id": "800-160v1r1#0110",
+     "doc": "800-160v1r1",
+     "pages": [
+      59,
+      59
+     ]
+    },
+    {
+     "n": 3,
+     "chunk_id": "800-161r1#0132",
+     "doc": "800-161r1",
+     "pages": [
+      71,
+      72
+     ]
+    },
+    {
+     "n": 4,
+     "chunk_id": "800-160v1r1#0108",
+     "doc": "800-160v1r1",
+     "pages": [
+      57,
+      58
+     ]
+    },
+    {
+     "n": 5,
+     "chunk_id": "800-160v1r1#0113",
+     "doc": "800-160v1r1",
+     "pages": [
+      61,
+      61
+     ]
+    },
+    {
+     "n": 6,
+     "chunk_id": "800-160v1r1#0114",
+     "doc": "800-160v1r1",
+     "pages": [
+      61,
+      62
+     ]
+    },
+    {
+     "n": 7,
+     "chunk_id": "800-37r2#0240",
+     "doc": "800-37r2",
+     "pages": [
+      105,
+      105
+     ]
+    },
+    {
+     "n": 8,
+     "chunk_id": "800-161r1#0307",
+     "doc": "800-161r1",
+     "pages": [
+      156,
+      157
+     ]
+    },
+    {
+     "n": 9,
+     "chunk_id": "800-39#0021",
+     "doc": "800-39",
+     "pages": [
+      13,
+      13
+     ]
+    },
+    {
+     "n": 10,
+     "chunk_id": "800-161r1#0336",
+     "doc": "800-161r1",
+     "pages": [
+      170,
+      170
+     ]
+    }
+   ],
+   "gold_covered": [],
+   "all_gold_in_context": false,
+   "any_gold_in_context": false,
+   "judge": null
+  },
+  {
+   "id": "Q39",
+   "type": "unanswerable-nearmiss",
+   "answerable": false,
+   "question": "Which MITRE ATT&CK technique ID covers malicious PowerShell execution?",
+   "reference": null,
+   "raw": "ABSTAIN: The sources do not contain information about MITRE ATT&CK technique IDs for malicious PowerShell execution.",
+   "answer": "The sources do not contain information about MITRE ATT&CK technique IDs for malicious PowerShell execution.",
+   "abstained": true,
+   "note": "",
+   "withheld": null,
+   "cited": [],
+   "context": [
+    {
+     "n": 1,
+     "chunk_id": "800-82r3#0371",
+     "doc": "800-82r3",
+     "pages": [
+      218,
+      219
+     ]
+    },
+    {
+     "n": 2,
+     "chunk_id": "800-53r5#0817",
+     "doc": "800-53r5",
+     "pages": [
+      363,
+      363
+     ]
+    },
+    {
+     "n": 3,
+     "chunk_id": "800-94#0230",
+     "doc": "800-94",
+     "pages": [
+      97,
+      98
+     ]
+    },
+    {
+     "n": 4,
+     "chunk_id": "800-53B#0006",
+     "doc": "800-53B",
+     "pages": [
+      5,
+      6
+     ]
+    },
+    {
+     "n": 5,
+     "chunk_id": "800-82r3#0370",
+     "doc": "800-82r3",
+     "pages": [
+      217,
+      218
+     ]
+    },
+    {
+     "n": 6,
+     "chunk_id": "800-115#0159",
+     "doc": "800-115",
+     "pages": [
+      65,
+      65
+     ]
+    },
+    {
+     "n": 7,
+     "chunk_id": "800-53r5#0007",
+     "doc": "800-53r5",
+     "pages": [
+      5,
+      6
+     ]
+    },
+    {
+     "n": 8,
+     "chunk_id": "800-82r3#0331",
+     "doc": "800-82r3",
+     "pages": [
+      196,
+      196
+     ]
+    },
+    {
+     "n": 9,
+     "chunk_id": "800-82r3#0099",
+     "doc": "800-82r3",
+     "pages": [
+      68,
+      69
+     ]
+    },
+    {
+     "n": 10,
+     "chunk_id": "800-83r1#0112",
+     "doc": "800-83r1",
+     "pages": [
+      44,
+      45
+     ]
+    }
+   ],
+   "gold_covered": [],
+   "all_gold_in_context": false,
+   "any_gold_in_context": false,
+   "judge": null
+  },
+  {
+   "id": "Q40",
+   "type": "unanswerable-nearmiss",
+   "answerable": false,
+   "question": "Within how many days must a HIPAA-covered entity notify affected individuals of a breach?",
+   "reference": null,
+   "raw": "ANSWER: The sources do not specify the number of days a HIPAA-covered entity must notify affected individuals of a breach.",
+   "answer": "(withheld: the model's reply had no valid citation)",
+   "abstained": true,
+   "note": "downgraded: answer had no valid citation",
+   "withheld": "The sources do not specify the number of days a HIPAA-covered entity must notify affected individuals of a breach.",
+   "cited": [],
+   "context": [
+    {
+     "n": 1,
+     "chunk_id": "800-122#0080",
+     "doc": "800-122",
+     "pages": [
+      33,
+      33
+     ]
+    },
+    {
+     "n": 2,
+     "chunk_id": "800-100#0125",
+     "doc": "800-100",
+     "pages": [
+      64,
+      64
+     ]
+    },
+    {
+     "n": 3,
+     "chunk_id": "800-61r2#0032",
+     "doc": "800-61r2",
+     "pages": [
+      22,
+      23
+     ]
+    },
+    {
+     "n": 4,
+     "chunk_id": "800-122#0079",
+     "doc": "800-122",
+     "pages": [
+      32,
+      33
+     ]
+    },
+    {
+     "n": 5,
+     "chunk_id": "800-122#0111",
+     "doc": "800-122",
+     "pages": [
+      46,
+      47
+     ]
+    },
+    {
+     "n": 6,
+     "chunk_id": "800-122#0081",
+     "doc": "800-122",
+     "pages": [
+      33,
+      34
+     ]
+    },
+    {
+     "n": 7,
+     "chunk_id": "800-122#0097",
+     "doc": "800-122",
+     "pages": [
+      40,
+      41
+     ]
+    },
+    {
+     "n": 8,
+     "chunk_id": "800-161r1#0228",
+     "doc": "800-161r1",
+     "pages": [
+      116,
+      116
+     ]
+    },
+    {
+     "n": 9,
+     "chunk_id": "800-37r2#0349",
+     "doc": "800-37r2",
+     "pages": [
+      164,
+      164
+     ]
+    },
+    {
+     "n": 10,
+     "chunk_id": "800-37r2#0366",
+     "doc": "800-37r2",
+     "pages": [
+      171,
+      171
+     ]
+    }
+   ],
+   "gold_covered": [],
+   "all_gold_in_context": false,
+   "any_gold_in_context": false,
+   "judge": {
+    "claims": [
+     {
+      "claim": "The sources do not specify the number of days a HIPAA-covered entity must notify affected individuals of a breach.",
+      "cited": [],
+      "supported_by_cited": true,
+      "supported_by_any": true
+     }
+    ],
+    "correctness": "correct",
+    "reason": "The provided sources discuss breach notification requirements for federal agencies under OMB M-07-16 and NIST SP 800-122, but do not specify HIPAA breach notification timelines for covered entities.",
+    "raw": "{\"claims\":[{\"claim\":\"The sources do not specify the number of days a HIPAA-covered entity must notify affected individuals of a breach.\",\"cited\":[],\"supported_by_cited\":true,\"supported_by_any\":true}],\"correctness\":\"correct\",\"reason\":\"The provided sources discuss breach notification requirements for federal agencies under OMB M-07-16 and NIST SP 800-122, but do not specify HIPAA breach notification timelines for covered entities.\"}"
+   }
+  },
+  {
+   "id": "Q41",
+   "type": "unanswerable-nearmiss",
+   "answerable": false,
+   "question": "What are the three Pod Security Standards profiles in Kubernetes?",
+   "reference": null,
+   "raw": "ABSTAIN: The sources do not contain information about Kubernetes Pod Security Standards profiles.",
+   "answer": "The sources do not contain information about Kubernetes Pod Security Standards profiles.",
+   "abstained": true,
+   "note": "",
+   "withheld": null,
+   "cited": [],
+   "context": [
+    {
+     "n": 1,
+     "chunk_id": "800-53r5#0374",
+     "doc": "800-53r5",
+     "pages": [
+      171,
+      172
+     ]
+    },
+    {
+     "n": 2,
+     "chunk_id": "800-172#0050",
+     "doc": "800-172",
+     "pages": [
+      28,
+      29
+     ]
+    },
+    {
+     "n": 3,
+     "chunk_id": "800-190#0072",
+     "doc": "800-190",
+     "pages": [
+      37,
+      38
+     ]
+    },
+    {
+     "n": 4,
+     "chunk_id": "800-190#0071",
+     "doc": "800-190",
+     "pages": [
+      37,
+      37
+     ]
+    },
+    {
+     "n": 5,
+     "chunk_id": "IR-8374#0012",
+     "doc": "IR-8374",
+     "pages": [
+      11,
+      11
+     ]
+    },
+    {
+     "n": 6,
+     "chunk_id": "800-161r1#0604",
+     "doc": "800-161r1",
+     "pages": [
+      327,
+      327
+     ]
+    },
+    {
+     "n": 7,
+     "chunk_id": "AI-100-1#0038",
+     "doc": "AI-100-1",
+     "pages": [
+      23,
+      24
+     ]
+    },
+    {
+     "n": 8,
+     "chunk_id": "800-160v1r1#0110",
+     "doc": "800-160v1r1",
+     "pages": [
+      59,
+      59
+     ]
+    },
+    {
+     "n": 9,
+     "chunk_id": "800-190#0111",
+     "doc": "800-190",
+     "pages": [
+      61,
+      63
+     ]
+    },
+    {
+     "n": 10,
+     "chunk_id": "800-160v1r1#0112",
+     "doc": "800-160v1r1",
+     "pages": [
+      60,
+      61
+     ]
+    }
+   ],
+   "gold_covered": [],
+   "all_gold_in_context": false,
+   "any_gold_in_context": false,
+   "judge": null
+  },
+  {
+   "id": "Q42",
+   "type": "unanswerable-nearmiss",
+   "answerable": false,
+   "question": "What are the five pillars of CISA's Zero Trust Maturity Model?",
+   "reference": null,
+   "raw": "ABSTAIN: The sources do not contain information about CISA's Zero Trust Maturity Model.",
+   "answer": "The sources do not contain information about CISA's Zero Trust Maturity Model.",
+   "abstained": true,
+   "note": "",
+   "withheld": null,
+   "cited": [],
+   "context": [
+    {
+     "n": 1,
+     "chunk_id": "800-207#0004",
+     "doc": "800-207",
+     "pages": [
+      4,
+      5
+     ]
+    },
+    {
+     "n": 2,
+     "chunk_id": "800-207#0105",
+     "doc": "800-207",
+     "pages": [
+      56,
+      57
+     ]
+    },
+    {
+     "n": 3,
+     "chunk_id": "800-207#0008",
+     "doc": "800-207",
+     "pages": [
+      10,
+      10
+     ]
+    },
+    {
+     "n": 4,
+     "chunk_id": "800-207#0010",
+     "doc": "800-207",
+     "pages": [
+      11,
+      11
+     ]
+    },
+    {
+     "n": 5,
+     "chunk_id": "800-207#0101",
+     "doc": "800-207",
+     "pages": [
+      55,
+      55
+     ]
+    },
+    {
+     "n": 6,
+     "chunk_id": "800-207#0014",
+     "doc": "800-207",
+     "pages": [
+      13,
+      13
+     ]
+    },
+    {
+     "n": 7,
+     "chunk_id": "800-207#0104",
+     "doc": "800-207",
+     "pages": [
+      56,
+      56
+     ]
+    },
+    {
+     "n": 8,
+     "chunk_id": "800-207#0009",
+     "doc": "800-207",
+     "pages": [
+      10,
+      11
+     ]
+    },
+    {
+     "n": 9,
+     "chunk_id": "800-207#0013",
+     "doc": "800-207",
+     "pages": [
+      13,
+      13
+     ]
+    },
+    {
+     "n": 10,
+     "chunk_id": "800-207#0005",
+     "doc": "800-207",
+     "pages": [
+      5,
+      5
+     ]
+    }
+   ],
+   "gold_covered": [],
+   "all_gold_in_context": false,
+   "any_gold_in_context": false,
+   "judge": null
+  },
+  {
+   "id": "Q43",
+   "type": "unanswerable-absent",
+   "answerable": false,
+   "question": "What is the CVSS base score of the Log4Shell vulnerability (CVE-2021-44228)?",
+   "reference": null,
+   "raw": "ABSTAIN: The sources do not contain the CVSS base score for CVE-2021-44228.",
+   "answer": "The sources do not contain the CVSS base score for CVE-2021-44228.",
+   "abstained": true,
+   "note": "",
+   "withheld": null,
+   "cited": [],
+   "context": [
+    {
+     "n": 1,
+     "chunk_id": "800-126r3#0068",
+     "doc": "800-126r3",
+     "pages": [
+      39,
+      39
+     ]
+    },
+    {
+     "n": 2,
+     "chunk_id": "800-115#0141",
+     "doc": "800-115",
+     "pages": [
+      58,
+      59
+     ]
+    },
+    {
+     "n": 3,
+     "chunk_id": "800-128#0145",
+     "doc": "800-128",
+     "pages": [
+      68,
+      69
+     ]
+    },
+    {
+     "n": 4,
+     "chunk_id": "800-124r2#0072",
+     "doc": "800-124r2",
+     "pages": [
+      38,
+      38
+     ]
+    },
+    {
+     "n": 5,
+     "chunk_id": "800-137#0090",
+     "doc": "800-137",
+     "pages": [
+      46,
+      46
+     ]
+    },
+    {
+     "n": 6,
+     "chunk_id": "800-124r2#0073",
+     "doc": "800-124r2",
+     "pages": [
+      38,
+      39
+     ]
+    },
+    {
+     "n": 7,
+     "chunk_id": "800-126r3#0067",
+     "doc": "800-126r3",
+     "pages": [
+      38,
+      39
+     ]
+    },
+    {
+     "n": 8,
+     "chunk_id": "800-126r3#0054",
+     "doc": "800-126r3",
+     "pages": [
+      33,
+      33
+     ]
+    },
+    {
+     "n": 9,
+     "chunk_id": "800-126r3#0055",
+     "doc": "800-126r3",
+     "pages": [
+      33,
+      33
+     ]
+    },
+    {
+     "n": 10,
+     "chunk_id": "800-53r5#0590",
+     "doc": "800-53r5",
+     "pages": [
+      269,
+      270
+     ]
+    }
+   ],
+   "gold_covered": [],
+   "all_gold_in_context": false,
+   "any_gold_in_context": false,
+   "judge": null
+  },
+  {
+   "id": "Q44",
+   "type": "unanswerable-absent",
+   "answerable": false,
+   "question": "What are the five Trust Services Criteria evaluated in a SOC 2 audit?",
+   "reference": null,
+   "raw": "ABSTAIN: The sources do not contain information about the five Trust Services Criteria evaluated in a SOC 2 audit.",
+   "answer": "The sources do not contain information about the five Trust Services Criteria evaluated in a SOC 2 audit.",
+   "abstained": true,
+   "note": "",
+   "withheld": null,
+   "cited": [],
+   "context": [
+    {
+     "n": 1,
+     "chunk_id": "800-207#0047",
+     "doc": "800-207",
+     "pages": [
+      28,
+      29
+     ]
+    },
+    {
+     "n": 2,
+     "chunk_id": "800-53Ar5#0259",
+     "doc": "800-53Ar5",
+     "pages": [
+      162,
+      163
+     ]
+    },
+    {
+     "n": 3,
+     "chunk_id": "800-53Ar5#0692",
+     "doc": "800-53Ar5",
+     "pages": [
+      493,
+      493
+     ]
+    },
+    {
+     "n": 4,
+     "chunk_id": "800-207#0091",
+     "doc": "800-207",
+     "pages": [
+      48,
+      49
+     ]
+    },
+    {
+     "n": 5,
+     "chunk_id": "800-53Ar5#0691",
+     "doc": "800-53Ar5",
+     "pages": [
+      492,
+      493
+     ]
+    },
+    {
+     "n": 6,
+     "chunk_id": "800-53Ar5#0120",
+     "doc": "800-53Ar5",
+     "pages": [
+      56,
+      57
+     ]
+    },
+    {
+     "n": 7,
+     "chunk_id": "800-53r5#0398",
+     "doc": "800-53r5",
+     "pages": [
+      183,
+      183
+     ]
+    },
+    {
+     "n": 8,
+     "chunk_id": "800-146#0083",
+     "doc": "800-146",
+     "pages": [
+      41,
+      43
+     ]
+    },
+    {
+     "n": 9,
+     "chunk_id": "800-53Ar5#0644",
+     "doc": "800-53Ar5",
+     "pages": [
+      462,
+      463
+     ]
+    },
+    {
+     "n": 10,
+     "chunk_id": "800-53Ar5#0265",
+     "doc": "800-53Ar5",
+     "pages": [
+      167,
+      168
+     ]
+    }
+   ],
+   "gold_covered": [],
+   "all_gold_in_context": false,
+   "any_gold_in_context": false,
+   "judge": null
+  },
+  {
+   "id": "Q45",
+   "type": "unanswerable-absent",
+   "answerable": false,
+   "question": "What was the timeline of the SolarWinds supply chain compromise?",
+   "reference": null,
+   "raw": "ABSTAIN: The sources do not contain information about the SolarWinds supply chain compromise timeline.",
+   "answer": "The sources do not contain information about the SolarWinds supply chain compromise timeline.",
+   "abstained": true,
+   "note": "",
+   "withheld": null,
+   "cited": [],
+   "context": [
+    {
+     "n": 1,
+     "chunk_id": "800-161r1#0584",
+     "doc": "800-161r1",
+     "pages": [
+      310,
+      311
+     ]
+    },
+    {
+     "n": 2,
+     "chunk_id": "800-161r1#0547",
+     "doc": "800-161r1",
+     "pages": [
+      294,
+      294
+     ]
+    },
+    {
+     "n": 3,
+     "chunk_id": "800-161r1#0008",
+     "doc": "800-161r1",
+     "pages": [
+      13,
+      13
+     ]
+    },
+    {
+     "n": 4,
+     "chunk_id": "800-161r1#0361",
+     "doc": "800-161r1",
+     "pages": [
+      183,
+      184
+     ]
+    },
+    {
+     "n": 5,
+     "chunk_id": "800-161r1#0362",
+     "doc": "800-161r1",
+     "pages": [
+      184,
+      184
+     ]
+    },
+    {
+     "n": 6,
+     "chunk_id": "800-53r5#0900",
+     "doc": "800-53r5",
+     "pages": [
+      398,
+      398
+     ]
+    },
+    {
+     "n": 7,
+     "chunk_id": "800-161r1#0219",
+     "doc": "800-161r1",
+     "pages": [
+      113,
+      113
+     ]
+    },
+    {
+     "n": 8,
+     "chunk_id": "800-161r1#0522",
+     "doc": "800-161r1",
+     "pages": [
+      280,
+      281
+     ]
+    },
+    {
+     "n": 9,
+     "chunk_id": "800-161r1#0220",
+     "doc": "800-161r1",
+     "pages": [
+      113,
+      113
+     ]
+    },
+    {
+     "n": 10,
+     "chunk_id": "800-161r1#0364",
+     "doc": "800-161r1",
+     "pages": [
+      185,
+      185
+     ]
+    }
+   ],
+   "gold_covered": [],
+   "all_gold_in_context": false,
+   "any_gold_in_context": false,
+   "judge": null
+  },
+  {
+   "id": "Q46",
+   "type": "unanswerable-absent",
+   "answerable": false,
+   "question": "What new Functions were added in NIST CSF 3.0?",
+   "reference": null,
+   "raw": "ABSTAIN: The sources do not mention NIST CSF 3.0 or describe any new Functions added in that version.",
+   "answer": "The sources do not mention NIST CSF 3.0 or describe any new Functions added in that version.",
+   "abstained": true,
+   "note": "",
+   "withheld": null,
+   "cited": [],
+   "context": [
+    {
+     "n": 1,
+     "chunk_id": "CSF-2.0#0029",
+     "doc": "CSF-2.0",
+     "pages": [
+      19,
+      20
+     ]
+    },
+    {
+     "n": 2,
+     "chunk_id": "CSF-2.0#0002",
+     "doc": "CSF-2.0",
+     "pages": [
+      2,
+      3
+     ]
+    },
+    {
+     "n": 3,
+     "chunk_id": "CSF-2.0#0020",
+     "doc": "CSF-2.0",
+     "pages": [
+      14,
+      14
+     ]
+    },
+    {
+     "n": 4,
+     "chunk_id": "CSF-2.0#0021",
+     "doc": "CSF-2.0",
+     "pages": [
+      14,
+      15
+     ]
+    },
+    {
+     "n": 5,
+     "chunk_id": "CSF-2.0#0001",
+     "doc": "CSF-2.0",
+     "pages": [
+      1,
+      2
+     ]
+    },
+    {
+     "n": 6,
+     "chunk_id": "CSF-2.0#0004",
+     "doc": "CSF-2.0",
+     "pages": [
+      5,
+      5
+     ]
+    },
+    {
+     "n": 7,
+     "chunk_id": "CSF-2.0#0005",
+     "doc": "CSF-2.0",
+     "pages": [
+      5,
+      6
+     ]
+    },
+    {
+     "n": 8,
+     "chunk_id": "CSF-2.0#0009",
+     "doc": "CSF-2.0",
+     "pages": [
+      7,
+      8
+     ]
+    },
+    {
+     "n": 9,
+     "chunk_id": "800-61r3#0025",
+     "doc": "800-61r3",
+     "pages": [
+      17,
+      18
+     ]
+    },
+    {
+     "n": 10,
+     "chunk_id": "CSF-2.0#0030",
+     "doc": "CSF-2.0",
+     "pages": [
+      20,
+      21
+     ]
+    }
+   ],
+   "gold_covered": [],
+   "all_gold_in_context": false,
+   "any_gold_in_context": false,
+   "judge": null
+  },
+  {
+   "id": "Q47",
+   "type": "unanswerable-absent",
+   "answerable": false,
+   "question": "What is the average cost of a ransomware attack on a US company?",
+   "reference": null,
+   "raw": "ABSTAIN: The sources do not contain the average cost of a ransomware attack on a US company.",
+   "answer": "The sources do not contain the average cost of a ransomware attack on a US company.",
+   "abstained": true,
+   "note": "",
+   "withheld": null,
+   "cited": [],
+   "context": [
+    {
+     "n": 1,
+     "chunk_id": "IR-8374#0020",
+     "doc": "IR-8374",
+     "pages": [
+      15,
+      16
+     ]
+    },
+    {
+     "n": 2,
+     "chunk_id": "800-161r1#0392",
+     "doc": "800-161r1",
+     "pages": [
+      205,
+      206
+     ]
+    },
+    {
+     "n": 3,
+     "chunk_id": "IR-8374#0005",
+     "doc": "IR-8374",
+     "pages": [
+      7,
+      7
+     ]
+    },
+    {
+     "n": 4,
+     "chunk_id": "IR-8374#0003",
+     "doc": "IR-8374",
+     "pages": [
+      5,
+      5
+     ]
+    },
+    {
+     "n": 5,
+     "chunk_id": "800-184#0079",
+     "doc": "800-184",
+     "pages": [
+      38,
+      38
+     ]
+    },
+    {
+     "n": 6,
+     "chunk_id": "IR-8374#0010",
+     "doc": "IR-8374",
+     "pages": [
+      9,
+      11
+     ]
+    },
+    {
+     "n": 7,
+     "chunk_id": "IR-8374#0029",
+     "doc": "IR-8374",
+     "pages": [
+      21,
+      22
+     ]
+    },
+    {
+     "n": 8,
+     "chunk_id": "IR-8374#0008",
+     "doc": "IR-8374",
+     "pages": [
+      8,
+      9
+     ]
+    },
+    {
+     "n": 9,
+     "chunk_id": "800-150#0079",
+     "doc": "800-150",
+     "pages": [
+      37,
+      37
+     ]
+    },
+    {
+     "n": 10,
+     "chunk_id": "IR-8374#0014",
+     "doc": "IR-8374",
+     "pages": [
+      12,
+      12
+     ]
+    }
+   ],
+   "gold_covered": [],
+   "all_gold_in_context": false,
+   "any_gold_in_context": false,
+   "judge": null
+  }
+ ]
+}

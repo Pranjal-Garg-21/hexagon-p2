@@ -1,0 +1,117 @@
+=== size=250 overlap=0  22:07:08 ===
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 11969.63it/s]
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (828 > 512). Running this sequence through the model will result in indexing errors
+10521 chunks; sampled token length median=292 max=930; 3.0% exceed 512 tokens (truncated)
+saved (10521, 384) in 1227s -> data/index/emb_250_ov0.npy
+10521 chunks | 35 answerable, 12 unanswerable | questions with no covering chunk at all: none
+
+== ALL ANSWERABLE (n=35) ==
+mode         R@1     R@3     R@5    R@10    R@20     MRR
+bm25       0.314   0.486   0.686   0.714   0.786   0.491
+dense      0.157   0.386   0.571   0.714   0.786   0.351
+hybrid     0.229   0.529   0.671   0.829   0.914   0.483
+
+== type=control-lookup (n=3) ==
+mode         R@1     R@3     R@5    R@10    R@20     MRR
+bm25       0.000   0.000   0.000   0.000   0.000   0.000
+dense      0.000   0.000   0.333   0.333   0.667   0.084
+hybrid     0.000   0.000   0.333   0.667   0.667   0.100
+
+== type=definition (n=7) ==
+mode         R@1     R@3     R@5    R@10    R@20     MRR
+bm25       0.571   0.714   0.857   0.857   0.857   0.648
+dense      0.429   0.857   1.000   1.000   1.000   0.624
+hybrid     0.429   0.857   0.857   1.000   1.000   0.667
+
+== type=list (n=13) ==
+mode         R@1     R@3     R@5    R@10    R@20     MRR
+bm25       0.308   0.615   0.846   0.923   0.923   0.508
+dense      0.077   0.308   0.462   0.692   0.692   0.250
+hybrid     0.154   0.615   0.692   0.846   1.000   0.409
+
+== type=multi-doc (n=6) ==
+mode         R@1     R@3     R@5    R@10    R@20     MRR
+bm25       0.333   0.333   0.500   0.500   0.750   0.711
+dense      0.083   0.250   0.333   0.500   0.583   0.366
+hybrid     0.333   0.417   0.417   0.667   0.833   0.767
+
+== type=numeric (n=6) ==
+mode         R@1     R@3     R@5    R@10    R@20     MRR
+bm25       0.167   0.333   0.667   0.667   0.833   0.298
+dense      0.167   0.333   0.667   0.833   1.000   0.371
+hybrid     0.167   0.333   0.833   0.833   0.833   0.339
+
+multi-doc: ALL gold passages covered in top-k (full@k)
+  bm25      full@5=0.17  full@10=0.17  full@20=0.50
+  dense     full@5=0.00  full@10=0.17  full@20=0.33
+  hybrid    full@5=0.00  full@10=0.33  full@20=0.67
+
+misses (no covering chunk in top-10):
+  bm25      8/35  ['Q01', 'Q06', 'Q08', 'Q16', 'Q17', 'Q18', 'Q19', 'Q31']
+  dense     8/35  ['Q01', 'Q13', 'Q16', 'Q17', 'Q18', 'Q27', 'Q29', 'Q35']
+  hybrid    4/35  ['Q01', 'Q16', 'Q18', 'Q27']
+
+score-threshold abstention signal (top-1 score; AUROC 0.5 = useless, 1.0 = perfect):
+  bm25   answerable mean=37.991  unanswerable mean=23.906  AUROC=0.843
+  dense  answerable mean=0.811  unanswerable mean=0.710  AUROC=0.950
+
+wrote /home/pranjal-garg/Downloads/hexagon-p2/eval/results/retrieval_c250_ov0.json
+=== size=250 overlap=80  22:27:58 ===
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 15525.79it/s]
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (513 > 512). Running this sequence through the model will result in indexing errors
+13156 chunks; sampled token length median=321 max=932; 4.4% exceed 512 tokens (truncated)
+saved (13156, 384) in 2360s -> data/index/emb_250_ov80.npy
+13156 chunks | 35 answerable, 12 unanswerable | questions with no covering chunk at all: none
+
+== ALL ANSWERABLE (n=35) ==
+mode         R@1     R@3     R@5    R@10    R@20     MRR
+bm25       0.357   0.579   0.721   0.721   0.814   0.555
+dense      0.257   0.457   0.571   0.771   0.850   0.430
+hybrid     0.371   0.686   0.729   0.779   0.914   0.586
+
+== type=control-lookup (n=3) ==
+mode         R@1     R@3     R@5    R@10    R@20     MRR
+bm25       0.000   0.000   0.000   0.000   0.667   0.041
+dense      0.000   0.667   0.667   0.667   1.000   0.240
+hybrid     0.000   0.333   0.333   0.667   1.000   0.236
+
+== type=definition (n=7) ==
+mode         R@1     R@3     R@5    R@10    R@20     MRR
+bm25       0.714   0.857   1.000   1.000   1.000   0.821
+dense      0.571   0.714   0.714   1.000   1.000   0.657
+hybrid     0.571   1.000   1.000   1.000   1.000   0.786
+
+== type=list (n=13) ==
+mode         R@1     R@3     R@5    R@10    R@20     MRR
+bm25       0.385   0.712   0.865   0.865   0.923   0.586
+dense      0.154   0.308   0.615   0.769   0.788   0.301
+hybrid     0.462   0.769   0.846   0.865   0.923   0.615
+
+== type=multi-doc (n=6) ==
+mode         R@1     R@3     R@5    R@10    R@20     MRR
+bm25       0.250   0.333   0.500   0.500   0.583   0.617
+dense      0.167   0.333   0.333   0.500   0.583   0.524
+hybrid     0.167   0.333   0.417   0.500   0.833   0.538
+
+== type=numeric (n=6) ==
+mode         R@1     R@3     R@5    R@10    R@20     MRR
+bm25       0.167   0.500   0.667   0.667   0.667   0.375
+dense      0.333   0.500   0.500   0.833   1.000   0.446
+hybrid     0.333   0.667   0.667   0.667   0.833   0.515
+
+multi-doc: ALL gold passages covered in top-k (full@k)
+  bm25      full@5=0.17  full@10=0.17  full@20=0.33
+  dense     full@5=0.00  full@10=0.17  full@20=0.33
+  hybrid    full@5=0.00  full@10=0.00  full@20=0.67
+
+misses (no covering chunk in top-10):
+  bm25      7/35  ['Q01', 'Q08', 'Q16', 'Q17', 'Q18', 'Q19', 'Q31']
+  dense     6/35  ['Q01', 'Q10', 'Q16', 'Q17', 'Q29', 'Q35']
+  hybrid    4/35  ['Q01', 'Q08', 'Q16', 'Q18']
+
+score-threshold abstention signal (top-1 score; AUROC 0.5 = useless, 1.0 = perfect):
+  bm25   answerable mean=37.787  unanswerable mean=24.749  AUROC=0.829
+  dense  answerable mean=0.810  unanswerable mean=0.708  AUROC=0.957
+
+wrote /home/pranjal-garg/Downloads/hexagon-p2/eval/results/retrieval_c250_ov80.json
+=== DONE 23:07:50 ===

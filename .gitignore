@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+# regenerable from the scripts (see README)
+data/raw_pdfs/
+data/pages.jsonl
+data/chunks_*.jsonl
+data/index/emb_*
+data/index/*.log
+# never commit credentials
+.env
+*.key
+ai_conversation/*.raw*
