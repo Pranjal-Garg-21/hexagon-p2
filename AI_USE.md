@@ -20,6 +20,10 @@
 - **Not independently verified:** the LLM judge's verdicts against human labels (a 12-item audit sample is provided at
   `eval/results/faithfulness_audit_hybrid.md` for manual checking). Findings in `docs/failure_analysis.md` were checked
   against the retrieved text by reading it, not by a second person.
+- **Human involvement in verification was limited.** Verification was done mainly by AI-run checks (the scripts above and an
+  LLM judge). The candidate also reviewed the work manually to some extent (running the system on some questions and looking
+  over results and documents), but this was not a deep or systematic review, and no agreement between the judge and human
+  labels was measured.
 
 ## Attempts that did not work (all visible in the conversation)
 Examples: a stalled model download that left the first embedding job hanging; a metrics bug (punctuation attached to
